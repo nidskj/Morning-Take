@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-11-30",
+    "date": "2026-11-30",
+    "market_snapshot": "Fri close: S&P 500 7,297 (+1.6%) · Nasdaq 24,129 (+2.3%) · Dow 50,774 (+1.2%) · Mon: Euro Stoxx 50 fut. +0.6%, Santander +2.9% pre-open on Spain vote · Chip stocks lead (Micron +7.6%) · US 10y ~4.93-4.96% · 2y ~4.70-4.74% · Brent ~$92.5 (+~2%, Gulf tensions; first monthly fall since June) · Dollar index ~104.1 (+2.4% in Nov) · USD/JPY ~159.7 (intervention watch near 160) · Gold ~$3,650 · S&P cuts France outlook to negative · ft.com not reachable; figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Swiss chemicals group Clariant agrees to buy US rival Ashland for about $4.7bn in cash",
+        "simple": "Clariant is buying Ashland, which makes ingredients for skincare, medicines and paints. A private equity firm is putting in money to help pay for it.",
+        "interview_line": "Clariant is selling a slow industrial unit and buying into consumer and pharma ingredients, with private equity money as part of the funding, which is a template for how mid-sized chemicals companies are reshaping themselves.",
+        "detail": [
+          "All-cash offer of $74 per share; funded by selling Clariant's adsorbents unit to Minerals Technologies for $957m (a divestment, i.e. selling a business to raise cash and refocus), committed debt, and up to CHF1.5bn from CD&R.",
+          "CD&R becomes an anchor shareholder (a large, long-term investor that backs management) with about 30%, while existing top holder SABIC is diluted (its percentage ownership shrinks as new shares are issued) to about 22% but supports the deal.",
+          "Clariant targets about $170m of annual synergies (cost savings or extra revenue from combining the two companies), which is how it justifies the takeover premium.",
+          "Needs Ashland shareholder and antitrust (competition-law) approval; closing expected around end-2027, a long gap that adds execution risk (the chance something derails the deal before it completes)."
+        ],
+        "tags": [
+          "m&a",
+          "chemicals",
+          "private equity"
+        ]
+      },
+      {
+        "headline": "Spain's conservatives win the election and Pedro Sánchez concedes, with the far right needed to govern",
+        "simple": "Spain's centre-right party won the most seats on Sunday and, with the far-right Vox party, has a majority. Spanish bank shares were set to jump.",
+        "interview_line": "Markets read Spain's result as more business-friendly, especially for banks that have paid a special windfall tax, but needing Vox to govern brings its own policy risk.",
+        "detail": [
+          "Provisional counts give Feijóo's PP roughly 132-134 seats and Vox about 50-52, a combined majority of the 350-seat Congress; PSOE about 115-116 (exact tallies still differ across sources).",
+          "Spanish banks rallied pre-market (Santander +2.9%) on hopes a PP-led government ends the bank windfall tax (an extra levy on profits seen as unusually high), lifting their expected earnings.",
+          "The euro barely moved and analysts had expected little impact on Spanish government bond spreads (the extra yield Spain pays over Germany to borrow), since a clear majority reduces political gridlock.",
+          "Same weekend, S&P moved France's outlook to negative (a warning that its credit rating may be cut), sharpening the contrast between Spain and France in European sovereign debt."
+        ],
+        "tags": [
+          "politics",
+          "banking",
+          "rates"
+        ]
+      },
+      {
+        "headline": "Verizon is in talks to buy US fibre broadband company Fidium for about $6bn",
+        "simple": "Verizon wants to buy Fidium, which runs fast home internet cables mainly in north-east America. It comes months after Verizon bought another fibre company, Frontier.",
+        "interview_line": "Telecoms groups are racing to own fibre to the home so they can sell broadband and mobile together, and private equity owners are cashing in after building these networks.",
+        "detail": [
+          "FT reports Fidium could be valued at about $6bn including debt (enterprise value, i.e. equity value plus net debt), reportedly roughly double what its private equity owners paid; a deal could come in weeks but another bidder may appear.",
+          "Sellers are Searchlight Capital and British Columbia Investment Management, a classic PE exit (when a private equity firm sells a company it owns to realise its return).",
+          "Fidium's fibre passes about 1.5m homes, aiming for 2m by end-2027; it would add to Verizon's ~$20bn Frontier deal in its goal to reach up to 50m locations.",
+          "Strategy is convergence (selling mobile and home broadband as a bundle to cut churn, the rate customers leave); for Verizon (~$197bn market value) the deal is small and likely funded from existing debt capacity."
+        ],
+        "tags": [
+          "m&a",
+          "telecoms",
+          "private equity"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "Sponsor co-investment in strategic M&A (CD&R in Clariant-Ashland) and PE exits to strategics (Searchlight selling Fidium) both point to more advisory and financing mandates as sponsors recycle capital.",
+      "Carve-outs to fund acquisitions (Clariant's $957m adsorbents sale) mean two sell-side and buy-side mandates per deal; expect more portfolio reshaping across European chemicals and US telecoms.",
+      "A clearer Spanish government and possible end to the bank windfall tax support Iberian bank valuations and ECM/DCM activity, while France's negative outlook and US 10y near 5% keep financing costs elevated."
+    ],
+    "left_field_question": "Why would a private equity firm agree to own just 30% of a listed company rather than buying something outright?",
+    "left_field_answer": "Taking a large minority stake lets the PE firm put money to work in a big deal it could not easily buy alone, with board influence but without the debt load of a full buyout. It also gives the company cheaper equity than issuing shares in the open market, and the PE firm can sell down later through share placements once the integration pays off."
+  },
+  {
     "id": "2026-11-27",
     "date": "2026-11-27",
     "market_snapshot": "US half-day after Thanksgiving · S&P 500/Nasdaq 100 futures up strongly (Nasdaq fut. ~+2.4% at one point) · Stoxx 600 ~+0.85% early, ~+1.8% on week but ~-1.5% for Nov · DAX ~+0.7% to ~25,400 · FTSE 100 ~+0.6% · Kosdaq ~+6.7% on chip rebound · US 10y ~4.91% (+7bp) · 2y ~4.69% · Brent ~$96-98 (first weekly gain in a month, Houthi strikes on Saudi refineries) · WTI ~$86 · Gold ~+2-3% to ~$3,630 · Dollar index flat on week after 19-month high Mon · ft.com not reachable; figures from secondary outlets, intraday and approximate, no reliable FX pair quotes",
