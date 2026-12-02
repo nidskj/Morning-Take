@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-02",
+    "date": "2026-12-02",
+    "market_snapshot": "Tue close: S&P 500 +0.8% to 7,404 · Nasdaq +1.3% (AMD +8%, chips rebound) · Dow +0.2% · Stoxx 600 +0.75% to 648.8, flat Wed open · US 10y ~5.06%, first close above 5% this week · Dec 9 Fed hike ~94% priced · Brent ~$95 (+4.8% Tue), WTI ~$86 on Hormuz mine strikes · Dollar index ~104.7 · Gold ~$3,606 · ft.com not reachable; stories and figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Oil jumps nearly 5% after Iran says tankers hit mines leaving the Strait of Hormuz",
+        "simple": "Iran says several oil tankers hit sea mines in the narrow sea route that carries much of the world's oil. Prices jumped because buyers fear supplies will get scarcer and more costly to ship.",
+        "interview_line": "The Hormuz mine reports pushed Brent back to about $95, a reminder that energy risk is feeding straight into inflation and the Fed's hiking path.",
+        "detail": [
+          "Brent (the global oil benchmark) settled at $94.79, up 4.8% on Tuesday, with WTI (the US benchmark) up 4.9% to $86.41, partly reversing an 18.7% fall in November.",
+          "Iran's Revolutionary Guards claimed three tankers struck mines on 1 Dec and more overnight; UKMTO (the UK navy's shipping-incident reporting centre) had not confirmed them, but underwriters price what they cannot rule out.",
+          "Expect higher war-risk premiums (extra insurance charged for sailing through conflict zones) and freight rates, raising delivered costs for Asian and European importers.",
+          "Analysts still flag a Q4 supply surplus and OPEC+ (the OPEC cartel plus allies such as Russia) has delayed 2027 quota decisions, so the spike could fade if no wider closure follows."
+        ],
+        "tags": [
+          "energy",
+          "geopolitics",
+          "commodities"
+        ]
+      },
+      {
+        "headline": "OpenAI struggles to raise $20bn as investors baulk at its $1.25tn price tag",
+        "simple": "OpenAI wanted to raise $30bn from investors, then cut its target to $20bn at a lower value, and still can't find enough buyers. Investors are worried about its huge losses.",
+        "interview_line": "OpenAI cutting its round and still struggling shows private AI valuations are being reset by public markets, especially after Anthropic's listing priced below hopes.",
+        "detail": [
+          "OpenAI first sought $30bn at a valuation of at least $1.4tn, then cut to up to $20bn at $1.25tn and extended the deadline, per the FT citing people familiar with the matter.",
+          "Last quarter's operating loss (loss from the core business before interest and tax), including stock-based compensation (staff pay given in shares), was about $13.5bn versus $567m at Anthropic.",
+          "Anthropic's IPO (first sale of shares on a stock exchange) priced below expectations, giving investors a public comparable (a listed peer used to value a private company) that undercuts OpenAI's ask.",
+          "Two investors said an eventual OpenAI listing might come at a down round (a valuation below the previous one), which matters for its large compute commitments funded partly by partners and debt."
+        ],
+        "tags": [
+          "tech",
+          "ecm",
+          "private markets"
+        ]
+      },
+      {
+        "headline": "US long-term borrowing costs close above 5% after strong factory data",
+        "simple": "Good news on US factories made investors more sure the Federal Reserve will raise rates next week. That pushed the interest rate on 10-year US government debt above 5% and lifted the dollar.",
+        "interview_line": "A 10-year Treasury above 5% raises the hurdle for every deal: debt costs more, valuations shrink and buyers who can pay in stock gain an edge.",
+        "detail": [
+          "The ISM manufacturing index (a monthly survey of US factory purchasing managers; above 50 means growth) came in at 55.4 for November, beating the 55.0 forecast and marking 11 straight months of expansion.",
+          "The 10-year Treasury yield (the annual return on 10-year US government bonds, the benchmark for mortgages and corporate debt) closed near 5.06% and traded around 5.07% early Wednesday, up about 11bp (0.11 percentage points).",
+          "CME FedWatch (a tool converting futures prices into rate-move odds) shows about a 94% chance of a 25bp hike on 9 Dec; the dollar index (DXY, the dollar against six major currencies) rose about 0.3% to around 104.7.",
+          "Stocks still rose as AI chipmakers rebounded, but the S&P 500 trades at about 17x forward earnings (price divided by next year's expected profit), its lowest since 2023, as higher yields weigh on valuations."
+        ],
+        "tags": [
+          "rates",
+          "macro",
+          "fx"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "ECM: OpenAI's struggle to close a cut-down round and Anthropic's soft IPO signal tougher pricing for late-stage tech issuers; expect more down rounds, structured deals and delayed listings.",
+      "Leveraged finance: a 10-year above 5% plus a near-certain Fed hike lifts all-in debt costs, squeezing LBO maths and favouring strategic acquirers using stock.",
+      "Energy and transport: the oil spike and higher shipping insurance support upstream and tanker cash flows but hurt airlines, chemicals and importers, which could prompt hedging, refinancing and defensive M&A."
+    ],
+    "left_field_question": "OpenAI can't raise money at $1.25tn even though AI chip stocks rallied this week. Why might public and private markets disagree on AI right now?",
+    "left_field_answer": "Chipmakers like AMD and Nvidia sell the picks and shovels and report real profits today, while OpenAI is losing about $13.5bn a quarter and must justify its value with future earnings. With 10-year yields above 5%, distant profits are worth less, and Anthropic's listing gave investors a public price to compare against, which hurts long-dated private bets most."
+  },
+  {
     "id": "2026-12-01",
     "date": "2026-12-01",
     "market_snapshot": "Mon close: S&P 500 +0.6% · Nasdaq 100 +1.3% (Alphabet +7.3%) · Tue: Stoxx 600 +0.6% (banks, miners lead) · Kospi +1.5%, Hang Seng -1% · US 10y ~4.96% · 2y ~4.77% (Dec 9 Fed hike ~96% priced) · Brent ~$91-92.5, WTI ~$83-84 (Hormuz worries) · Dollar index ~104.4, near 20-month high · Gold ~$3,635 · ft.com not reachable; stories and figures from secondary outlets, approximate",
