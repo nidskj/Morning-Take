@@ -1,5 +1,66 @@
 [
   {
+    "id": "2026-12-03",
+    "date": "2026-12-03",
+    "market_snapshot": "Wed close: S&P 500 ~flat · Dow +0.6% (7th straight gain) · Nasdaq lower as Nvidia -3% to $151.72 · Stoxx 600 +0.3% to 658 Thu open, 5th day up · US 10y ~5.06%, 2y ~4.86% · Brent ~$95.8, WTI ~$87.5 (+1%) · Dollar index ~104.8 · ft.com not reachable; stories and figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Nvidia's boss faces the US Senate over claims its AI chips were smuggled into China",
+        "simple": "Nvidia's chief executive is being questioned in public by US senators about whether its powerful chips reached China despite a ban. The US Justice Department has also demanded documents, and the shares fell 3%.",
+        "interview_line": "The Huang hearing shows political risk is now a real cost for AI chipmakers, since tighter export rules could cut off revenue and reshape who wins in the sector.",
+        "detail": [
+          "Huang is sole witness at the Senate Banking Committee hearing on export controls (government limits on selling sensitive technology abroad), following closed-door House sessions where lawmakers accused him of 'willful blindness'.",
+          "Nvidia received a DOJ subpoena (a legally binding demand for documents or testimony) in a chip-smuggling probe centred on Megaspeed, a Singapore customer suspected of diverting chips to China.",
+          "Nvidia fell 3% to $151.72 on Wednesday and dragged the Nasdaq lower in a rotation (investors switching from one sector to another) out of AI names while the Dow rose 0.6%.",
+          "Analysts expect traders to keep pricing a risk premium (a discount demanded for uncertainty) into January when the new Congress sits; Commerce Secretary Lutnick testifies publicly on 17 Dec."
+        ],
+        "tags": [
+          "tech",
+          "regulation",
+          "geopolitics"
+        ]
+      },
+      {
+        "headline": "Marvell's results disappoint and investors doubt its $115bn takeover of Lumentum",
+        "simple": "Chipmaker Marvell's sales forecast fell short of hopes and its shares dropped. Investors also worry it is overpaying for laser maker Lumentum, which it is buying with its own shares.",
+        "interview_line": "Because Marvell is paying in stock, its falling share price shrinks the Lumentum deal's value, and the wide gap to the offer shows the market doubts it closes as agreed.",
+        "detail": [
+          "Marvell fell about 2.4% despite raising its 2028 revenue target to $22bn, because quarterly guidance (management's forecast for next quarter) missed the most bullish expectations.",
+          "The Lumentum deal is all-stock with a fixed exchange ratio (4.5 Marvell shares per Lumentum share), so its value moves with Marvell's price; it was $115bn EV (enterprise value: equity plus net debt) at announcement in November.",
+          "One analysis puts the merger-arbitrage spread (the gap between the offer value and the target's share price) near 18%, a sign the market sees real risk of the deal failing or being repriced.",
+          "Marvell owes a $3.2bn reverse break fee (paid to the target if the buyer can't complete, here for regulatory reasons); closing is targeted for the first half of 2028."
+        ],
+        "tags": [
+          "m&a",
+          "tech",
+          "equities"
+        ]
+      },
+      {
+        "headline": "Argenx shares hit a record after its new nerve-disease drug matched the standard treatment",
+        "simple": "Belgian drugmaker Argenx said its new medicine worked at least as well as the current treatment for a rare nerve disease. Its shares jumped about 17%, the best performer in Europe.",
+        "interview_line": "Argenx proving a second blockbuster candidate makes it less of a one-drug story, which is exactly what earns biotechs a premium from buyers and investors.",
+        "detail": [
+          "The Phase 3 trial (the final, large-scale test before seeking approval) of empasiprubart in multifocal motor neuropathy met its primary endpoint (the main result the trial was designed to prove).",
+          "It showed non-inferiority (being no worse than an existing treatment) to IVIg (antibody infusions from donated blood, today's standard care) on grip strength at 24 weeks, with a p-value below 0.0001 (very unlikely to be chance).",
+          "Shares closed up about 16.7% at €1,071.50 in Brussels, a record, after already gaining about 36% this year; it would be Argenx's second product after Vyvgart.",
+          "Analysts flag sell-the-news risk (selling once good news is public) given the premium valuation; Argenx gave no timeline for regulatory filing."
+        ],
+        "tags": [
+          "healthcare",
+          "equities"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "Tech M&A: export-control and DOJ scrutiny of Nvidia raise regulatory risk for any China-exposed semiconductor deal, lengthening timelines and pushing for bigger break fees and tighter conditions.",
+      "Stock-funded deals: Marvell's wide Lumentum spread shows the danger of fixed-ratio all-stock deals when the buyer's shares fall; expect more collars and cash components in negotiations.",
+      "Healthcare: Argenx's trial win lifts biotech valuations and pharma's appetite for late-stage assets, supporting healthcare M&A and follow-on equity raises even with the 10-year above 5%."
+    ],
+    "left_field_question": "If you were advising Lumentum's board today, would you worry that Marvell's share price has fallen since the deal was signed?",
+    "left_field_answer": "Yes, because with a fixed exchange ratio Lumentum holders carry Marvell's share-price risk, so the deal is worth well below the headline $115bn. But they will own a third of the combined company and share the upside if the AI optics logic holds, and the $3.2bn break fee protects against regulators blocking it. I'd focus on regulatory risk and whether Marvell might try to renegotiate rather than the daily price."
+  },
+  {
     "id": "2026-12-02",
     "date": "2026-12-02",
     "market_snapshot": "Tue close: S&P 500 +0.8% to 7,404 · Nasdaq +1.3% (AMD +8%, chips rebound) · Dow +0.2% · Stoxx 600 +0.75% to 648.8, flat Wed open · US 10y ~5.06%, first close above 5% this week · Dec 9 Fed hike ~94% priced · Brent ~$95 (+4.8% Tue), WTI ~$86 on Hormuz mine strikes · Dollar index ~104.7 · Gold ~$3,606 · ft.com not reachable; stories and figures from secondary outlets, approximate",
