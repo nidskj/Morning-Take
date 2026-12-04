@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-04",
+    "date": "2026-12-04",
+    "market_snapshot": "Thu close: S&P 500 +0.1% to 7,406 · Nasdaq +0.3% · Dow -0.2% to 51,157 · Fri: Nasdaq 100 futures fell as much as 2.2% on OpenAI report · Stoxx 600 ~flat near 656 · US 10y ~5.09% before payrolls (~90k expected) · Brent ~$94 (-1.5%) · Dollar up 6 days running · ft.com not reachable; stories and figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "OpenAI's sales have stopped growing, setting off a global sell-off in AI stocks",
+        "simple": "A report says ChatGPT maker OpenAI's sales have been flat for two months and are about 20% below its own target. Shares in chip and cloud companies that depend on it fell sharply.",
+        "interview_line": "If the biggest AI customer is slowing, the hundreds of billions being spent on chips and data centres look riskier, and that hits valuations, financing and OpenAI's own IPO plans.",
+        "detail": [
+          "The WSJ reports OpenAI ended November at about $50bn annualised revenue (current monthly sales times 12), flat since September and roughly 20% below an internal Q4 target near $62bn.",
+          "The slowdown is blamed mainly on a weak reception for GPT-6.2 and softer consumer and enterprise spending since Q3, when quarterly revenue first passed $10bn.",
+          "Nasdaq 100 futures (contracts betting on the index's future level) dropped as much as 2.2%, with Nvidia, CoreWeave, Oracle, AMD, Broadcom and Korean chipmakers hit as counterparty risk (the danger a key customer can't pay its commitments) gets repriced.",
+          "The miss adds pressure ahead of a possible OpenAI IPO (initial public offering, first sale of shares to the public) and lands the same week Anthropic is set to join the Nasdaq 100 on 21 Dec."
+        ],
+        "tags": [
+          "tech",
+          "equities",
+          "ipo"
+        ]
+      },
+      {
+        "headline": "Tesla says talks to merge with SpaceX are moving forward but no deal is agreed",
+        "simple": "Tesla's chair told shareholders that talks to combine Tesla with Elon Musk's rocket company SpaceX have made progress but could still fail. Together they would be worth about $3.5tn.",
+        "interview_line": "The real fight is over how many SpaceX shares each Tesla share is worth, because whoever wins that ratio decides how a $3.5tn company is split between two sets of shareholders.",
+        "detail": [
+          "Separate special committees (groups of independent directors set up to negotiate where insiders like Musk sit on both sides) are running the talks; chair Robyn Denholm said 'we have not yet reached agreement'.",
+          "The main dispute is the exchange ratio (how many shares of one company each share of the other converts into): Tesla trades near 180x forward P/E (share price divided by expected next-year earnings) versus about 44x for SpaceX.",
+          "Musk favours an all-stock deal, which needs approval from a majority of Tesla's outstanding shares plus regulators; reports suggest the sides want terms before Christmas, possibly slipping into early 2027.",
+          "Shareholders re-elected Musk, Denholm and JB Straubel despite ISS (a proxy adviser that tells big funds how to vote) recommending against Denholm."
+        ],
+        "tags": [
+          "m&a",
+          "tech",
+          "governance"
+        ]
+      },
+      {
+        "headline": "Apollo and Canada's pension fund agree to buy power company Capital Power for C$21bn",
+        "simple": "Private equity firm Apollo and Canada's national pension fund will buy Canadian electricity producer Capital Power, paying 23% more than its share price. Its shares jumped about 19%.",
+        "interview_line": "It shows big private investors will pay up for power plants because AI data centres need huge amounts of reliable electricity, and long-term owners like pension funds want that steady income.",
+        "detail": [
+          "The C$85 per share all-cash offer is a 23% premium (amount above the pre-deal share price) to the 2 Dec close and 33% to the 30-day VWAP (volume-weighted average price, a typical price over a period).",
+          "It values the equity at about C$14bn (US$9.8bn) and EV (enterprise value: equity plus net debt) at about C$21bn (US$14.7bn), making it a take-private (buying all listed shares and delisting the company).",
+          "CPP Investments takes about 35% with shared governance alongside Apollo funds, with OMERS and Temasek co-investing (investing directly next to the lead buyer) through the same vehicle.",
+          "The shareholder vote is expected in February 2027 and closing in H2 2027; it builds on a 2025 US$3bn Apollo–Capital Power partnership to buy US gas-fired plants."
+        ],
+        "tags": [
+          "m&a",
+          "energy",
+          "private equity"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "TMT and ECM: OpenAI's revenue stall could delay AI IPOs and push investors to demand tougher terms on data-centre debt (e.g. TeraWulf's reported ~$5bn bond), while depressed valuations open take-private and consolidation opportunities.",
+      "Mega-M&A advisory: a Tesla–SpaceX combination would be one of the largest deals ever, with fees for special-committee advisers, fairness opinions and potentially contested shareholder votes.",
+      "Power and infrastructure: Capital Power confirms sponsors and pension funds will pay double-digit premiums for generation assets tied to AI electricity demand, and keeps leveraged finance busy even with the 10-year near 5.1%."
+    ],
+    "left_field_question": "If AI revenue is slowing, why are investors still paying a 23% premium for power plants built to feed AI data centres?",
+    "left_field_answer": "Power plants earn money from electricity demand broadly, not from any one AI company, and many sell power under long contracts, so they are a safer way to play the theme than chip or model stocks. For a pension fund with a 20-year horizon, steady contracted cash flows matter more than one quarter of OpenAI sales, though a lasting AI slowdown would weaken the case for new capacity."
+  },
+  {
     "id": "2026-12-03",
     "date": "2026-12-03",
     "market_snapshot": "Wed close: S&P 500 ~flat · Dow +0.6% (7th straight gain) · Nasdaq lower as Nvidia -3% to $151.72 · Stoxx 600 +0.3% to 658 Thu open, 5th day up · US 10y ~5.06%, 2y ~4.86% · Brent ~$95.8, WTI ~$87.5 (+1%) · Dollar index ~104.8 · ft.com not reachable; stories and figures from secondary outlets, approximate",
