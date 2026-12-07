@@ -1,5 +1,66 @@
 [
   {
+    "id": "2026-12-07",
+    "date": "2026-12-07",
+    "market_snapshot": "Fri close: S&P 500 -1.5% to 7,297 · Nasdaq -2.4% to 24,187 · Mon: S&P futures ~-0.2% before Fed · Nikkei mixed · US 10y ~5.05-5.1% · 2y ~4.86% · Brent ~$91.6 (third daily fall) · Dollar index ~104.7 · ft.com not reachable; stories and figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "The Fed looks set to raise interest rates this week even though US jobs are now falling",
+        "simple": "The US lost 6,000 jobs in November, but markets still expect the central bank to raise rates on Wednesday because prices are rising too fast.",
+        "interview_line": "The Fed is choosing to fight inflation even as hiring stalls, so what matters this week is whether it signals more hikes in 2027, because that sets borrowing costs for everyone.",
+        "detail": [
+          "Nonfarm payrolls (the monthly count of US jobs outside farming) fell 6,000 versus ~86k expected, with Sep–Oct revised down 78k and the three-month average down to 47k.",
+          "Fed funds futures (contracts that bet on where the Fed's rate will be) price ~95% odds of a 25bp hike (0.25 percentage points) to 4.00–4.25% at the 8–9 Dec FOMC (the Fed's rate-setting committee).",
+          "Focus is on the dot plot (each official's forecast for future rates); more than two 2027 hikes would be read as hawkish (leaning towards tighter policy) and could push the 10-year yield (the 10-year government borrowing rate) above ~5.1%.",
+          "Stagflation risk (weak growth plus high inflation) is rising, while President Trump is publicly demanding a large cut, which adds pressure on Fed independence."
+        ],
+        "tags": [
+          "rates",
+          "macro"
+        ]
+      },
+      {
+        "headline": "Nvidia misses a deadline for its results filing after finding failures in its internal checks",
+        "simple": "Nvidia, the world's biggest AI chipmaker, says it can't file its quarterly report on time because its internal financial checks broke down at the top. Its shares fell about 8%, wiping roughly $280bn off its value.",
+        "interview_line": "Nvidia's numbers aren't wrong yet, but when the most important company in the AI trade admits weak controls at the top, investors start pricing governance risk into the whole sector.",
+        "detail": [
+          "Nvidia filed an NT 10-Q (a notice that its quarterly report will be late), its first late quarterly filing since 2006, for the quarter ended 25 Oct.",
+          "It found material weaknesses in ICFR (internal control over financial reporting: serious gaps in the checks that keep the accounts reliable), tied to the board's probe into CEO Jensen Huang's undisclosed relationships and possible export-control breaches.",
+          "Management and the audit committee said earlier control assessments and PwC's controls audit opinion (the auditor's sign-off that the checks work) should no longer be relied upon, though no restatement (re-issuing past accounts with corrections) is needed so far.",
+          "Nvidia plans to file within the five-day extension (to ~9 Dec); the US DoJ reportedly found no evidence of criminal wrongdoing on China chip shipments, giving some relief to futures."
+        ],
+        "tags": [
+          "tech",
+          "governance",
+          "equities"
+        ]
+      },
+      {
+        "headline": "Samsung is close to buying US data-centre cooling firm Modexus for about $15bn",
+        "simple": "Samsung is in late talks to buy Modexus, which makes cooling systems that keep AI data centres from overheating, for about double its stock market value. It would be the biggest overseas purchase ever by a South Korean company.",
+        "interview_line": "It shows the AI boom is moving beyond chips into the physical kit around them, like power and cooling, and buyers are paying big premiums to secure it.",
+        "detail": [
+          "Bloomberg reports an all-cash deal at ~$15bn versus a ~$7.6bn market cap (total value of the company's shares), implying a premium (price paid above the share price) of roughly 100%; shares jumped 50–60% after hours.",
+          "Modexus (formerly Modine Manufacturing, NYSE: MOD) makes liquid and air cooling for data centres, a bottleneck as AI racks draw far more power and heat.",
+          "The deal would top Samsung's ~$8bn Harman takeover; Samsung says it can't confirm talks, and an announcement could come as soon as this week.",
+          "A foreign buyer of a US data-centre supplier could face CFIUS review (the US committee that screens foreign takeovers for national-security risk)."
+        ],
+        "tags": [
+          "m&a",
+          "tech",
+          "industrials"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "Financing conditions: another Fed hike with the 10-year near 5.1% keeps leveraged finance and IG issuance costly, so expect issuers to rush deals before year-end and sponsors to lean on private credit.",
+      "TMT and ECM: Nvidia's governance scare plus Friday's AI sell-off may delay tech IPOs and convertible deals until volatility settles, while lower valuations can revive take-private interest.",
+      "Sector M&A: Samsung–Modexus confirms strategic buyers will pay ~100% premiums for AI infrastructure (cooling, power, industrials), pointing to more cross-border mandates and CFIUS-heavy advisory work."
+    ],
+    "left_field_question": "If jobs are falling, why would a central bank raise interest rates rather than cut them?",
+    "left_field_answer": "Because the Fed thinks inflation is the bigger danger: if prices stay high, people and firms start expecting more inflation and it becomes harder to stop. A weak jobs month makes the hike riskier, but the Fed would rather slow the economy a bit now than face a bigger fight later, which is why markets will focus on how many more hikes it signals."
+  },
+  {
     "id": "2026-12-04",
     "date": "2026-12-04",
     "market_snapshot": "Thu close: S&P 500 +0.1% to 7,406 · Nasdaq +0.3% · Dow -0.2% to 51,157 · Fri: Nasdaq 100 futures fell as much as 2.2% on OpenAI report · Stoxx 600 ~flat near 656 · US 10y ~5.09% before payrolls (~90k expected) · Brent ~$94 (-1.5%) · Dollar up 6 days running · ft.com not reachable; stories and figures from secondary outlets, approximate",
