@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-08",
+    "date": "2026-12-08",
+    "market_snapshot": "Mon close: S&P 500 -1.0% to 7,223 · Nasdaq -1.5% to 23,826 · Dow -0.7% to 50,421 · Philly chip index ~-4% · US 10y ~5.04% · 2y ~4.81% · Brent ~$93 (rebound on Middle East risk) · WTI ~$84.4 · ft.com not reachable; stories and figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Tesla and SpaceX call off what would have been the biggest merger ever",
+        "simple": "Elon Musk's two biggest companies couldn't agree on what each was worth, so talks to combine them ended. Tesla shares fell about 10%.",
+        "interview_line": "The Tesla–SpaceX collapse shows that even with the same controlling shareholder, a mega-deal lives or dies on valuation, and the market had clearly priced in a premium that's now gone.",
+        "detail": [
+          "Special committees (boards of independent directors set up to negotiate when insiders sit on both sides of a deal) for each company failed to agree terms, chiefly valuation, per Tesla's filing.",
+          "Talks reportedly involved a 10–30% premium (the extra paid over the current share price) for Tesla holders; Tesla closed -10.4% at ~$368, wiping roughly $170bn of market cap (total share value).",
+          "SpaceX shares fell only ~2.9%; Baird downgraded Tesla, and analysts cut price targets by up to 21%, though some think talks could revive.",
+          "Related-party transactions (deals between companies with the same controlling owner) face heavy fairness-opinion (a bank's formal view that the price is fair) and litigation scrutiny, which raises execution risk."
+        ],
+        "tags": [
+          "m&a",
+          "tech",
+          "equities"
+        ]
+      },
+      {
+        "headline": "Nvidia admits its internal money checks failed and delays its quarterly report",
+        "simple": "Nvidia, the world's key AI chip maker, says its bosses didn't follow its own rules, so it can't file its results on time. Its shares and other chip stocks fell sharply.",
+        "interview_line": "When the company at the centre of the AI boom says it can't vouch for its own controls, it tests how much of the AI trade rests on trust in one firm.",
+        "detail": [
+          "Nvidia filed an NT 10-Q (a notice that a quarterly report will be late), taking a five-day extension to Wednesday 9 Dec; some board members reportedly want more time.",
+          "It disclosed material weaknesses (serious flaws in internal control over financial reporting) linked to senior managers not disclosing relationships, and a failure of 'tone at the top' (leadership setting ethical standards), tied to a board review of CEO Jensen Huang.",
+          "PwC (its auditor) warned of an adverse opinion (a formal finding that controls are ineffective) if the weaknesses persist at the January year-end; prior financials are not said to be wrong.",
+          "Shares fell ~5.7% Monday, removing ~$190bn of value, and the Philadelphia Semiconductor Index (a benchmark of chip stocks) dropped ~4%."
+        ],
+        "tags": [
+          "tech",
+          "equities",
+          "governance"
+        ]
+      },
+      {
+        "headline": "The Fed is expected to raise interest rates tomorrow while long-term borrowing costs sit above 5%",
+        "simple": "The US central bank meets this week and is widely expected to put rates up because prices are still rising too fast, even though hiring has stalled.",
+        "interview_line": "Tomorrow's Fed decision matters less for the hike itself than for the signal on 2027, because with the 10-year above 5% every extra hike feeds straight into the cost of debt for companies.",
+        "detail": [
+          "Fed funds futures (contracts betting on the Fed's rate) price ~94% odds of a 25bp hike (0.25 percentage points) to 4.00–4.25% at the 8–9 Dec FOMC (the Fed's rate-setting committee).",
+          "The 10-year Treasury yield (the US government's 10-year borrowing rate) is ~5.04% and the 2-year ~4.81%, so the curve is positively sloped (long rates above short rates).",
+          "Supply is heavy: a $39bn 10-year auction today and a $22bn 30-year auction Thursday; a weak bid-to-cover (demand relative to bonds on offer) could push yields higher.",
+          "Brent (the global oil benchmark) rebounded to ~$93 on renewed Middle East hostilities, keeping inflation pressure alive and complicating any 2027 pause."
+        ],
+        "tags": [
+          "rates",
+          "macro",
+          "energy"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "Mega-cap M&A risk: Tesla–SpaceX shows related-party deals can collapse on valuation late in the process, a fee risk for advisers, though a revived deal would still be the largest ever.",
+      "Financing conditions: a Fed hike with 10y yields above 5% and a falling tech tape make debt and IPO windows choppier, pushing issuers to move fast or wait for January.",
+      "Sector M&A keeps going where it's strategic: Verizon's $6.5bn Fidium fibre buy and the reported ~$15bn Samsung–Modexus talks show telecoms/tech consolidation continuing despite market swings."
+    ],
+    "left_field_question": "If Nvidia's governance problems made investors sell AI stocks broadly, which kinds of companies might actually benefit?",
+    "left_field_answer": "Rivals such as AMD or custom-chip designers could win customers who want a second supplier and less reliance on one firm. Big cloud companies building their own chips also gain bargaining power, and auditors and governance advisers see more demand. More broadly, money leaving crowded AI trades could move into cheaper, cash-generative sectors."
+  },
+  {
     "id": "2026-12-07",
     "date": "2026-12-07",
     "market_snapshot": "Fri close: S&P 500 -1.5% to 7,297 · Nasdaq -2.4% to 24,187 · Mon: S&P futures ~-0.2% before Fed · Nikkei mixed · US 10y ~5.05-5.1% · 2y ~4.86% · Brent ~$91.6 (third daily fall) · Dollar index ~104.7 · ft.com not reachable; stories and figures from secondary outlets, approximate",
