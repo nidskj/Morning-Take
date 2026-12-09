@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-12-09",
+    "date": "2026-12-09",
+    "market_snapshot": "Tue close: S&P 500 +0.5% to 7,257 · Nasdaq +0.8% to 24,026 · Dow +0.6% to 50,739 · FTSE 100 -0.2% to 10,952 (off intraday record) · US 10y ~5.01% · 2y ~4.83% · WTI ~$82.3 · Brent ~$90.8 · GBP/USD ~1.30 · EUR/USD ~1.085 · ft.com not reachable; stories and figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "The US central bank is expected to raise interest rates again today",
+        "simple": "The Fed is almost certain to make borrowing a bit more expensive today to fight rising prices. Markets care most about whether it hints at more increases next year.",
+        "interview_line": "A hike today is priced in, so the real market mover is the new dot plot: if the Fed signals more tightening in 2027, it keeps the 10-year near 5% and squeezes leveraged borrowers.",
+        "detail": [
+          "Consensus is a 25bp hike (0.25 percentage points) to a 4.00–4.25% fed funds range (the overnight rate banks charge each other); CME FedWatch puts it at ~95%, with the rest on 50bp.",
+          "October's hold drew two dissents (votes against the decision); Governor Waller has argued for 50bp but could accept 25bp with forward guidance (a signal about future moves) of another hike in January.",
+          "The new dot plot (each official's projected path for rates) will show 2027 expectations; Chair Warsh's press conference is at 2:30pm ET.",
+          "The 2y yield (~4.83%) is below the 10y (~5.01%), a positive curve (long-term rates above short-term), which points to sticky inflation expectations rather than imminent recession."
+        ],
+        "tags": [
+          "rates",
+          "macro"
+        ]
+      },
+      {
+        "headline": "Saudi Arabia is close to folding video-game giant EA into its own gaming group",
+        "simple": "Saudi Arabia's state fund bought EA, the maker of FIFA-style games, earlier this year. It now plans to merge it with its other gaming company to make one bigger business.",
+        "interview_line": "Folding EA into Savvy is the next step after the record $55bn take-private: the PIF is building a global gaming champion, and the bet now is on synergies, not just ownership.",
+        "detail": [
+          "The FT reports the PIF (Public Investment Fund, Saudi Arabia's sovereign wealth fund) could announce within weeks moving EA under Savvy Games Group; no final decision yet and regulatory approval needed.",
+          "It follows the $55bn take-private (buying all public shares so a company delists) of EA completed this year, the largest LBO (leveraged buyout, a purchase funded largely with debt) on record.",
+          "Andrew Wilson would run the combined group; Savvy's CEO left this month and the merger may wait for PIF's pending $6bn purchase of Chinese mobile-games firm Moonton.",
+          "An intra-portfolio merger (combining two companies with the same owner) can simplify capital structure and enable refinancing (replacing existing debt with new debt on different terms) of EA's buyout debt."
+        ],
+        "tags": [
+          "m&a",
+          "tech",
+          "sovereign wealth"
+        ]
+      },
+      {
+        "headline": "Private equity firm Cinven considers selling a slice of itself for the first time",
+        "simple": "Cinven, a big London buyout firm managing about €45bn, is thinking about selling part of its own business to an outside investor. The money would help it put cash into its next fund.",
+        "interview_line": "Cinven following CVC and Permira in selling a stake in itself shows how tough fundraising has become: GPs need more of their own capital in funds just as partners are leaving.",
+        "detail": [
+          "Cinven may sell a minority stake in its management company (the firm that runs the funds and earns fees) via a GP stake deal (an outside investor buying a share of a buyout firm's profits); no adviser or formal process yet.",
+          "Proceeds would fund the GP commitment (the money a firm's own partners invest alongside clients) to its next flagship fund, planned for late 2027, after three senior partners who were big contributors to the €13bn 2024 fund left.",
+          "It has also explored borrowing against expected proceeds from the €29bn TK Elevator sale (co-owned with Advent), a form of NAV or proceeds financing (loans secured on future fund cash flows).",
+          "Peers CVC and Permira have already sold stakes; GP stake deals are valued on a multiple of fee-related earnings (steady management-fee profit) and carried interest (the firm's share of investment gains)."
+        ],
+        "tags": [
+          "private equity",
+          "fundraising"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "Fed hike and a hawkish dot plot would keep the 10y near 5%, raising LBO financing costs and squeezing leveraged loan and high-yield issuance into year-end; IG refinancing windows may be pulled forward before January.",
+      "PIF's EA–Savvy combination signals sovereign wealth funds remain active consolidators in gaming/media; expect advisory mandates on restructuring, refinancing the EA buyout debt and regulatory approvals.",
+      "Cinven's GP stake exploration and NAV-style borrowing point to sponsor liquidity pressure: more GP-stake M&A, continuation funds and exits of large assets (e.g. TK Elevator) for FIG and sponsor coverage teams."
+    ],
+    "left_field_question": "If the Fed is raising rates to fight inflation, why might that actually make private equity firms sell more companies, not fewer?",
+    "left_field_answer": "Higher rates make leverage more expensive and push down valuations, but they also raise the pressure to return cash: LPs want distributions, GPs need capital for new funds (like Cinven), and debt maturities are coming due. That pushes sponsors toward exits, partial sales and continuation vehicles even at lower prices, so the deal count can hold up while prices fall."
+  },
+  {
     "id": "2026-12-08",
     "date": "2026-12-08",
     "market_snapshot": "Mon close: S&P 500 -1.0% to 7,223 · Nasdaq -1.5% to 23,826 · Dow -0.7% to 50,421 · Philly chip index ~-4% · US 10y ~5.04% · 2y ~4.81% · Brent ~$93 (rebound on Middle East risk) · WTI ~$84.4 · ft.com not reachable; stories and figures from secondary outlets, approximate",
