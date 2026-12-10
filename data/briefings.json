@@ -1,5 +1,66 @@
 [
   {
+    "id": "2026-12-10",
+    "date": "2026-12-10",
+    "market_snapshot": "Wed close: S&P 500 flat at 7,258 · Nasdaq +0.2% · Dow flat · US 10y -7bp to ~4.95% · 2y ~4.79% (2s10s 16bp, flattest since late 2024) · WTI ~$82.4 · Brent ~$90.1 · US CPI due today · ft.com not reachable; stories and figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "The US central bank raised interest rates and signalled more increases next year",
+        "simple": "The Fed made borrowing a bit more expensive to fight rising prices. It also hinted it will probably do it about twice more in 2027.",
+        "interview_line": "The hike was priced in; the story is the dot plot moving to about two more hikes in 2027, yet long yields fell, so markets read it as the Fed getting ahead of inflation rather than chasing it.",
+        "detail": [
+          "The FOMC (the Fed's rate-setting committee) raised the fed funds range (the overnight rate banks charge each other) by 25bp (0.25 percentage points) to 4.00–4.25%, its second hike of 2026, in a unanimous vote.",
+          "The dot plot (each official's projected path for rates) shows a 2027 median of about 4.6%, up from 4.1% in September, implying roughly two more quarter-point hikes.",
+          "The 10y Treasury yield fell ~7bp to ~4.95% and the 2s10s spread (gap between 2-year and 10-year yields) narrowed to 16bp, a flattening curve (long-term rates falling towards short-term) that signals rising growth worries.",
+          "Today's CPI (consumer price index, the main inflation gauge) is the next test: a hot print would firm up 2027 hike pricing."
+        ],
+        "tags": [
+          "rates",
+          "macro"
+        ]
+      },
+      {
+        "headline": "UK AI data-centre builder Nscale slows work on its huge site for Anthropic as it struggles to raise money",
+        "simple": "Nscale is building a giant computer centre in West Virginia to rent to AI company Anthropic. It has slowed construction because it hasn't yet raised all the money it needs.",
+        "interview_line": "Nscale shows the AI build-out's weak link isn't demand but financing: a $45bn contract with a top AI lab still can't get funded fast enough when rates are near 5% and lenders want guarantees.",
+        "detail": [
+          "Nscale is ramping down work at its Monarch campus until project financing (debt raised against a single asset's future cash flows) closes, which it expects in Q1 2027.",
+          "The ~$45bn, six-year Anthropic lease for ~460MW (megawatts of power capacity) reportedly lets Anthropic terminate if financing milestones (deadlines to have funding in place) are missed, with February cited as the deadline.",
+          "The first building needs about $10.5bn for power and construction plus up to $22bn for chips and servers; a credit backstop (a guarantee from a stronger party, here Nvidia, to make debt easier to raise) is still unresolved.",
+          "Nscale has also pushed its New York IPO (initial public offering, first sale of shares on a stock exchange) into 2027 and dropped a $1.65bn Anyscale acquisition."
+        ],
+        "tags": [
+          "tech",
+          "credit",
+          "infrastructure"
+        ]
+      },
+      {
+        "headline": "Betting platform Polymarket's $1bn fundraise stalls as investors get cold feet",
+        "simple": "Polymarket, a website where people bet on real-world events, is struggling to raise $1bn from investors. Its rival Kalshi is now much bigger, and some backers are worried about politics and management.",
+        "interview_line": "Polymarket's stalled round shows private-market valuations still need a clear lead: with Kalshi doing roughly five times the volume, investors won't pay $20bn-plus for the number two.",
+        "detail": [
+          "The FT reports the ~$1bn round at a $20bn+ post-money valuation (company value including the new cash) led by 1789 Capital has stalled; some commitments are not legally binding.",
+          "Kalshi did ~$124bn of contract volume (total value of bets traded) in November versus ~$22bn notional (face value of trades) across Polymarket's platforms, and raised at $22bn in May.",
+          "Investors cite political risk from 1789's links to Donald Trump Jr, which could draw congressional scrutiny, plus governance (how a company is run and overseen) concerns over management expenses.",
+          "Polymarket says closed capital plus commitments exceed its target and that the timeline reflects its first CFO (chief financial officer) joining in September; it may still close by year-end."
+        ],
+        "tags": [
+          "fintech",
+          "venture",
+          "valuation"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "A hawkish Fed path (more hikes in 2027) keeps leveraged finance expensive; IG issuers may rush to refinance before January, but LBO and high-yield activity stays constrained.",
+      "Nscale's financing gap points to a wave of AI infrastructure capital-raising mandates: project finance, private credit, hyperscaler/chipmaker guarantees and possible distressed or strategic M&A among neoclouds.",
+      "Polymarket's stall and Nscale's IPO delay show tougher private-market and ECM conditions for growth companies; expect more structured rounds, down-round protections and consolidation in fintech."
+    ],
+    "left_field_question": "If AI demand is so strong that Anthropic signs a $45bn contract, why can't the company building the data centre raise the money?",
+    "left_field_answer": "Lenders look at who carries the risk, not just the headline contract: Nscale is a young company, the lease can be terminated if milestones slip, and the building plus chips cost over $30bn upfront. With rates near 5%, lenders want a strong guarantor like Nvidia or more equity first, so strong demand doesn't automatically mean cheap financing."
+  },
+  {
     "id": "2026-12-09",
     "date": "2026-12-09",
     "market_snapshot": "Tue close: S&P 500 +0.5% to 7,257 · Nasdaq +0.8% to 24,026 · Dow +0.6% to 50,739 · FTSE 100 -0.2% to 10,952 (off intraday record) · US 10y ~5.01% · 2y ~4.83% · WTI ~$82.3 · Brent ~$90.8 · GBP/USD ~1.30 · EUR/USD ~1.085 · ft.com not reachable; stories and figures from secondary outlets, approximate",
