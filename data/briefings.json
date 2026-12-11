@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-11",
+    "date": "2026-12-11",
+    "market_snapshot": "Thu close: S&P 500 -2.9% to 7,047 · Nasdaq -3.0% to 23,334 · Dow -3.1% (-1,587pts) to 49,149 · US 10y ~4.94% · Brent ~$88.4 (-2%) · WTI ~$80.1 · Dollar index at YTD high · GBP/USD ~1.29 (20-month low) · ft.com not reachable; stories and figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "US stocks had their worst day in months after sticky inflation and worries about AI funding",
+        "simple": "Prices are still rising too fast and the Fed plans more rate rises, so investors sold. Fears that AI data centres can't get funded made tech fall hardest.",
+        "interview_line": "The CPI print was in line, but on top of a hawkish dot plot and the Nscale funding pause it made investors question both cheap money and AI capex at once, and those two pillars have been carrying the market.",
+        "detail": [
+          "The S&P 500 fell 2.91% and the Dow 3.13% (about 1,587 points), the sharpest one-day drop in months, with the Nasdaq down 3.03% as AI-linked chip stocks led losses.",
+          "November CPI (consumer price index, the main inflation gauge) rose 3.7% year on year, in line with forecasts; core CPI (excluding volatile food and energy) was 2.9%, which the market read as too sticky for the Fed to ease.",
+          "This came a day after the FOMC (the Fed's rate-setting committee) hiked 25bp (0.25 percentage points) and its dot plot (officials' projected rate path) signalled two more hikes in 2027; President Trump blamed the Fed for the slide.",
+          "Nscale's pause of its ~$69bn Monarch data centre in West Virginia, pending an Nvidia loan guarantee (a promise to repay lenders if the borrower can't), sharpened fears over AI capex (capital expenditure) financing; TSMC fell ~4.7% in Asia."
+        ],
+        "tags": [
+          "equities",
+          "rates",
+          "tech"
+        ]
+      },
+      {
+        "headline": "Chinese AI company DeepSeek is reportedly planning a Shanghai stock market listing worth about $250bn",
+        "simple": "DeepSeek, a Chinese AI firm, may sell shares to the public next year. The company would be valued at almost three times what investors paid in October.",
+        "interview_line": "A $250bn DeepSeek listing in Shanghai would show China building its own AI capital markets, just as US investors start doubting AI funding at home.",
+        "detail": [
+          "Reuters reports DeepSeek is targeting an IPO (initial public offering, its first sale of shares to the public) on Shanghai's STAR Market (China's tech-focused exchange), with a filing as early as 6 February and a debut around mid-2027.",
+          "The ~$250bn target is about 2.8x the October round, which valued it above $90bn; a June round valued it at ~$52bn, a steep step-up (rise in valuation between rounds).",
+          "Revenue was running at a ~$1bn annualised rate (current pace scaled up to a full year) in September, so the implied valuation is roughly 250x revenue; DeepSeek has not commented and terms are preliminary.",
+          "An expedited review (fast-tracked regulatory approval) would show Beijing steering domestic savings into strategic tech, and it would compete with US AI listings for global ECM (equity capital markets, raising money by selling shares) demand."
+        ],
+        "tags": [
+          "ecm",
+          "tech",
+          "china"
+        ]
+      },
+      {
+        "headline": "Oil prices fell as hopes grew for an end to the Iran war",
+        "simple": "Oil got cheaper because people think the war with Iran may end and more oil will flow. That would help bring down fuel prices.",
+        "interview_line": "Oil is unwinding its war premium, down over 20% from October, which helps on inflation, but it squeezes energy company cash flows just as the Fed keeps rates high.",
+        "detail": [
+          "Brent (the global oil price benchmark) fell ~2% to about $88.4 and WTI (the US benchmark) ~2.2% to about $80.1, with WTI now down roughly 23% from about $110 in mid-October.",
+          "The drivers were a US House resolution to end the Iran war and the replacement of Benjamin Netanyahu as Israeli prime minister, both seen as reducing the geopolitical risk premium (extra price paid for fear of supply disruption).",
+          "Gulf shipments are recovering, but Strait of Hormuz (the channel carrying about a fifth of world oil) risk remains, and a supply surplus is forecast for 2027.",
+          "A strong dollar (the dollar index, which measures it against major currencies, is at a year-to-date high) also weighs on crude, because oil priced in dollars costs more for other buyers."
+        ],
+        "tags": [
+          "energy",
+          "geopolitics",
+          "commodities"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "A ~3% equity drawdown and higher rate expectations will push some year-end ECM deals into 2027 and widen high-yield spreads, making LBO financing harder until volatility settles.",
+      "DeepSeek's planned STAR listing and the US AI funding squeeze point to a split AI capital market: Chinese state-backed IPOs versus US neoclouds turning to structured debt, private credit and strategic investors, which creates advisory and financing mandates.",
+      "Falling oil (WTI down ~23% since October) reopens energy M&A valuation debates: lower prices push E&P consolidation and asset sales, while buyers and sellers now disagree on what assets are worth."
+    ],
+    "left_field_question": "Inflation came in exactly as expected, so why did the market fall 3%?",
+    "left_field_answer": "Markets react to surprises in the overall picture, not one number. 'In line' at 3.7% confirmed the Fed won't cut and may hike twice more, and that landed on top of AI funding fears. Investors were already positioned for a soft landing at high valuations, so even no good news was enough to trigger selling."
+  },
+  {
     "id": "2026-12-10",
     "date": "2026-12-10",
     "market_snapshot": "Wed close: S&P 500 flat at 7,258 · Nasdaq +0.2% · Dow flat · US 10y -7bp to ~4.95% · 2y ~4.79% (2s10s 16bp, flattest since late 2024) · WTI ~$82.4 · Brent ~$90.1 · US CPI due today · ft.com not reachable; stories and figures from secondary outlets, approximate",
