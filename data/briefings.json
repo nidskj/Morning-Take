@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-14",
+    "date": "2026-12-14",
+    "market_snapshot": "Fri close: S&P 500 +0.3% to 7,066 · Nasdaq +1.1% to 23,588 · Dow -0.3% to 48,994 (S&P -3.2% on week) · US 10y ~4.88% · Brent ~$86 (+1% Mon after -6% Fri) · WTI ~$78 · Nikkei +2.1% Mon · USD/JPY ~161.5 · EUR/USD ~1.078 · Dollar index near 21-month high · ft.com not reachable; stories and figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Europe's, Britain's and Japan's central banks are all expected to raise interest rates this week",
+        "simple": "Three big central banks will probably make borrowing more expensive this week to fight high prices. That follows the US Fed, which raised rates last week.",
+        "interview_line": "With the Fed, ECB, Bank of England and Bank of Japan all hiking, the whole developed world is tightening together, which means the cost of money is going up everywhere at once rather than just in the US.",
+        "detail": [
+          "The ECB (European Central Bank) is expected on Thursday to lift its deposit rate (what banks earn on cash parked with it) 25bp (0.25 percentage points) to 2.75%; all 73 economists in a Reuters poll expect it.",
+          "The BoE (Bank of England) is a closer call: markets price roughly a 75-80% chance of a hike from 4.00% to 4.25%, but economists are split, and Wednesday's UK CPI (consumer price index, the main inflation gauge) will be decisive.",
+          "The BoJ (Bank of Japan) is expected on Friday to go from 1.25% to 1.50%, its third hike this year and the highest level since 1995, with the yen near a four-month low at ~161.5 per dollar.",
+          "The hikes are largely priced in (already reflected in market prices), so forward guidance (signals about future moves) matters most; the tightening is driven by energy-led inflation from the Middle East conflict."
+        ],
+        "tags": [
+          "rates",
+          "central banks",
+          "fx"
+        ]
+      },
+      {
+        "headline": "Oil has fallen to its lowest price since August as supply recovers and peace hopes grow",
+        "simple": "Oil fell 6% on Friday because there is now more oil than buyers need and the Iran war may be ending. Cheaper oil should help fuel bills and inflation.",
+        "interview_line": "The oil story has flipped from a war shortage to a glut: Gulf supply is nearly back to normal and producers are cutting prices to keep customers, which takes some pressure off inflation.",
+        "detail": [
+          "Brent (the global oil price benchmark) fell ~6% on Friday to about $85, its lowest close since August, and WTI (the US benchmark) to about $78, with crude heading for its fifth weekly loss in six; Brent edged back to ~$86 on Monday.",
+          "Gulf supply has recovered close to pre-war levels and regional producers are cutting OSPs (official selling prices, the prices they quote to refiners) to defend market share, which is a classic sign of a glut (oversupply).",
+          "The geopolitical risk premium (extra price paid for fear of disruption) shrank after a non-binding US House vote (213-208) to halt Iran operations, and after Israel's leadership change; Goldman sees a slightly negative premium with fair value in the low $90s.",
+          "Hormuz risk has not gone: Iran claimed mines hit tankers in the Strait, which US Central Command denied, and prices are still above the ~$72 pre-war level."
+        ],
+        "tags": [
+          "energy",
+          "commodities",
+          "geopolitics"
+        ]
+      },
+      {
+        "headline": "Trump and Xi will meet for dinner at the G20 in Miami as their trade truce nears its end",
+        "simple": "The US and Chinese leaders meet on Tuesday. Their deal to keep tariffs lower runs out in January, and businesses want to know if it will be extended.",
+        "interview_line": "The truce has kept tariffs down and rare earths flowing; if Tuesday's dinner doesn't extend it, January brings a real tariff cliff for supply chains, so markets are watching closely even though the White House is playing it down.",
+        "detail": [
+          "The truce dates from the October 2025 Busan summit: the US cut tariffs (taxes on imports) on Chinese goods, and Beijing eased curbs on rare earths (minerals vital for chips, magnets and defence) and delayed new export controls.",
+          "It expires in January, and Tuesday's dinner is the last scheduled Trump-Xi meeting before then; officials say there is 'no reason not to extend' it, but the White House has signalled that no announcement may come.",
+          "Taiwan is a risk: Xi warned Trump over it at their Shenzhen talks last month, and any flare-up could hit chip supply chains and tech valuations already hurt by AI capex (capital expenditure) worries.",
+          "The G20 (forum of the 20 biggest economies) opens in Miami this week; Wall Street strategists are still forecasting double-digit US equity gains in 2027 despite last week's 3% drawdown (fall from a recent peak)."
+        ],
+        "tags": [
+          "trade",
+          "geopolitics",
+          "china"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "A synchronised G7 hiking cycle lifts base rates for acquisition financing in euros, sterling and yen, which squeezes LBO returns and favours strategic buyers with strong balance sheets over sponsors relying on leverage.",
+      "Oil at an August low, with Gulf producers cutting prices, reopens energy M&A: weaker E&Ps become targets, and consolidators can buy reserves more cheaply, although bid-ask gaps on long-term price decks may slow signings.",
+      "A clear truce extension would lower the risk premium on cross-border industrial, auto and semiconductor deals; if it lapses, CFIUS and tariff uncertainty push clients toward supply-chain carve-outs and nearshoring M&A."
+    ],
+    "left_field_question": "If almost every major central bank is raising rates, why is the dollar still near a 21-month high?",
+    "left_field_answer": "Currencies move on the gap between rates, not on the direction. The Fed raised first and signalled two more hikes, and US yields near 4.9% still beat Europe's 2.75% and Japan's 1.5%, so money keeps flowing into dollars. The dollar would only weaken if the others start hiking faster than the market already expects."
+  },
+  {
     "id": "2026-12-11",
     "date": "2026-12-11",
     "market_snapshot": "Thu close: S&P 500 -2.9% to 7,047 · Nasdaq -3.0% to 23,334 · Dow -3.1% (-1,587pts) to 49,149 · US 10y ~4.94% · Brent ~$88.4 (-2%) · WTI ~$80.1 · Dollar index at YTD high · GBP/USD ~1.29 (20-month low) · ft.com not reachable; stories and figures from secondary outlets, approximate",
