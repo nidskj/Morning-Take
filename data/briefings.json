@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-15",
+    "date": "2026-12-15",
+    "market_snapshot": "Mon: S&P 500 ~-1% (lowest close since late Nov) · Nvidia -3.1% to $123.60 · US 10y ~4.86% · 2y ~4.72% · Brent ~$85 · WTI ~$77 · Tue: MSCI Asia ex-Japan -1.4% · Kospi -2.4% · Nikkei ~-0.8% · USD/JPY ~161.9 · S&P futures +0.3% · ft.com not reachable; stories and figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "AstraZeneca agrees to buy obesity drugmaker Rhythm for about $10bn",
+        "simple": "Britain's biggest drug company is buying a US firm that treats rare genetic forms of obesity. It is AstraZeneca's biggest purchase since 2021.",
+        "interview_line": "AstraZeneca is paying a near-50% premium to get into obesity through the rare-disease door, rather than fighting Lilly and Novo head-on in mass-market weight-loss drugs.",
+        "detail": [
+          "Terms: $128 per share in cash upfront (about $10.1bn equity value, i.e. the price for all the shares) plus a CVR (contingent value right, an extra payment only if milestones are hit) of up to $14 a share, taking the total to up to ~$11.2bn.",
+          "The upfront price is a 48% premium (amount paid above the market price) to Rhythm's $86.44 close on 3 November, before bid talk leaked; the FT first reported the deal was close on Sunday.",
+          "The deal runs through Alexion, AstraZeneca's rare-disease unit bought for $39bn in 2021; Rhythm's lead drug Imcivree treats rare genetic obesity and won expanded US approval this year.",
+          "AstraZeneca lined up a multibillion-dollar bridge loan (short-term bank financing, later refinanced with bonds) from several Wall Street banks; closing is expected in H1 2027, subject to antitrust (competition) approval."
+        ],
+        "tags": [
+          "m&a",
+          "healthcare",
+          "financing"
+        ]
+      },
+      {
+        "headline": "Oracle's sales beat forecasts, but its huge AI spending is burning through cash",
+        "simple": "Oracle's cloud business grew fast and beat expectations. But it is spending so much on AI data centres that far more money is going out than coming in.",
+        "interview_line": "Oracle shows the AI trade's new question: demand isn't the problem, it's whether companies can fund the build-out, with Oracle burning $24bn of cash in a single quarter.",
+        "detail": [
+          "Fiscal Q2 revenue was $22.1bn (+38%), with cloud revenue $14.3bn (+80%) and cloud infrastructure up ~146%; non-GAAP EPS (earnings per share excluding one-off items) was $2.04, and FY EPS guidance was raised to at least $8.10.",
+          "Capex (capital expenditure, spending on data centres and chips) hit $30.8bn, leaving FCF (free cash flow, cash left after investment) at about -$24.4bn for the quarter; the CFO warned margins (profit as a share of sales) face near-term pressure.",
+          "RPO (remaining performance obligations, the contracted revenue backlog) was $638bn, up $115bn year on year but down from $664bn last quarter, the first sequential drop.",
+          "Shares rose ~3-6% after hours, but Asian chip stocks still fell on Tuesday (SK Hynix -3%), showing that worries about AI funding and rising debt are outweighing strong demand."
+        ],
+        "tags": [
+          "tech",
+          "ai",
+          "credit"
+        ]
+      },
+      {
+        "headline": "Nvidia shares hit a 19-month low as US senators push to block some of its China chip sales",
+        "simple": "US lawmakers want the government to pull some of Nvidia's licences to sell chips that could reach China. Nvidia's shares fell to their lowest in over a year and a half.",
+        "interview_line": "Nvidia's problem has shifted from demand to governance and export risk, and when the bellwether of the AI trade trades below $3tn, it drags financing appetite for the whole AI supply chain.",
+        "detail": [
+          "Nvidia fell 3.1% to $123.60 on Monday, its lowest close since May 2025, taking its market cap (total value of its shares) below $3tn and pulling the S&P 500 down about 1%.",
+          "A bipartisan (both parties) group of senators asked the Commerce Department to suspend or revoke export licences (government permits to sell abroad) for Nvidia chips bound for China and Southeast Asian intermediaries.",
+          "This adds to a board investigation flagged in Nvidia's delayed 10-Q (quarterly filing to the SEC) into possible export-control violations linked to a Taiwanese customer, which could bring fines.",
+          "Commerce Secretary Howard Lutnick testifies to the Senate Banking Committee on Thursday; together with Tuesday's Trump-Xi dinner at the G20, this is a key event risk (a scheduled event that could move prices sharply) for chip stocks."
+        ],
+        "tags": [
+          "tech",
+          "regulation",
+          "geopolitics"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "AstraZeneca-Rhythm shows big pharma is still paying high premiums for de-risked rare-disease and obesity assets; expect more bolt-on biotech M&A financed with bridge loans, which means fees for both advisory and leveraged finance teams.",
+      "Oracle's negative free cash flow means hyperscaler capex is increasingly funded with debt, which drives investment-grade bond issuance, private credit and data-centre project finance, but rising leverage could tighten spreads and ratings headroom.",
+      "Nvidia's export and governance overhang raises regulatory risk on cross-border semiconductor deals (CFIUS and export-licence conditions) and could delay AI-related IPOs while the sector's valuations reset."
+    ],
+    "left_field_question": "Oracle beat forecasts and its shares went up, so why did chip stocks in Asia fall the next morning?",
+    "left_field_answer": "Investors focused on how Oracle is paying for growth, not on the growth itself: $31bn of capex and -$24bn of free cash flow in one quarter means more borrowing. If the biggest buyers of AI chips have to rely on debt, markets worry future chip orders could slow if credit gets tighter. That, plus Nvidia's export risk, outweighed the earnings beat."
+  },
+  {
     "id": "2026-12-14",
     "date": "2026-12-14",
     "market_snapshot": "Fri close: S&P 500 +0.3% to 7,066 · Nasdaq +1.1% to 23,588 · Dow -0.3% to 48,994 (S&P -3.2% on week) · US 10y ~4.88% · Brent ~$86 (+1% Mon after -6% Fri) · WTI ~$78 · Nikkei +2.1% Mon · USD/JPY ~161.5 · EUR/USD ~1.078 · Dollar index near 21-month high · ft.com not reachable; stories and figures from secondary outlets, approximate",
