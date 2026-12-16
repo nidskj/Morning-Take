@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-16",
+    "date": "2026-12-16",
+    "market_snapshot": "Tue: Dow -1.6% to 47,714 (now down for 2026) · S&P 500 -1.3% to 6,893 · Nasdaq -0.9% · Oracle +9.9% · US 10y ~4.86-4.88% · 2y ~4.69% · Brent ~$84 · WTI ~$77 · Wed: MSCI Asia-Pac ~-1.9% (lowest since April) · Nikkei -0.3% · Hang Seng -0.8% · BoJ expected to hike to 1.5% Thu-Fri · ft.com not reachable; stories and figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Imperial Brands turns down a joint takeover bid from Altria and Japan Tobacco",
+        "simple": "The maker of Davidoff and Rizla said no to two bigger tobacco firms that want to buy it and split it up, saying the price was too low. The buyers are expected to come back with more.",
+        "interview_line": "Imperial's rejection looks like a classic negotiating step: the bidders have until 24 December to firm up, and a carve-up structure lets two rivals buy a company neither could easily buy alone.",
+        "detail": [
+          "The board rejected the initial approach on valuation grounds; talks had reportedly put Imperial at up to a 30% premium (price paid above the share price before bid news) on a market value of roughly £27bn (~$35bn).",
+          "Under the UK Takeover Code's 'put up or shut up' rule (bidders must make a firm offer or walk away for six months), Altria and JT face a 24 December deadline; both are said to be preparing a higher bid, and Altria has said any offer would likely be in cash.",
+          "Reported split: JT takes the US arm ITG Brands plus Africa/Middle East, Altria takes Europe and international brands; this sidesteps antitrust (competition law) problems, since Altria buying ITG would push US market concentration (measured by HHI, a standard concentration index) far above merger-guideline thresholds.",
+          "Imperial shares are up 20%+ since bid talk emerged in late November, while JT shares fell on the rebuff, showing investors expect the buyers to pay more."
+        ],
+        "tags": [
+          "m&a",
+          "consumer",
+          "uk"
+        ]
+      },
+      {
+        "headline": "Oracle has to hand back $13bn to Chinese-linked customers after new US chip rules",
+        "simple": "New US rules stop Oracle renting big amounts of AI computing power to Chinese companies, so it is returning about $13bn those customers paid upfront.",
+        "interview_line": "The Oracle refund shows export controls are now hitting cloud contracts, not just chip sales, and it lands on a company already borrowing heavily to fund its AI build-out.",
+        "detail": [
+          "Oracle disclosed in filings, first reported by the FT, that it will return about $13.3bn of customer prepayments (cash paid in advance for future services); reports say ~$6.5bn is due within a year and ~$6.8bn later.",
+          "The trigger is new Commerce Department rules restricting overseas data centres from supplying large amounts of computing capacity to companies headquartered in China, including their foreign subsidiaries.",
+          "Prepayments had been helping fund Oracle's data-centre capex (capital expenditure on long-lived assets); losing them adds to a funding gap after a quarter of roughly -$24bn free cash flow (cash left after capex).",
+          "Oracle's CDS (credit default swaps, the price of insuring its debt against default) reportedly passed 400bp, a level more typical of sub-investment-grade borrowers, though its CFO says some customers have signed rule-compliant replacement deals."
+        ],
+        "tags": [
+          "tech",
+          "credit",
+          "geopolitics"
+        ]
+      },
+      {
+        "headline": "Nvidia stops shipping some China-approved AI chips to Chinese customers",
+        "simple": "Nvidia has told Chinese buyers it is pausing deliveries of several AI chips it is still legally allowed to sell there. It has not said why or for how long.",
+        "interview_line": "Nvidia pausing even export-compliant chips tells you policy risk on China is now so high that companies are pre-empting Washington rather than waiting for it.",
+        "detail": [
+          "Reuters reported Nvidia suspended shipments of several export-compliant (designed to fit under US export-control limits) chips, reportedly the L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D, and cancelled planned December trial deliveries of the RTX Pro 5500.",
+          "Reports say more than $35bn of Chinese orders could be at risk, though that figure is unconfirmed; Nvidia has given no reason or restart date.",
+          "It comes alongside the tighter Commerce rules that hit Oracle and congressional scrutiny of export licences (government permits to sell restricted technology abroad), suggesting a broader tightening of US-China tech policy.",
+          "Asian chip stocks fell on Wednesday and the S&P 500 posted a fifth straight daily loss, as AI-supply-chain worries combined with fears of further Fed rate hikes (the Fed raised rates to 4.00-4.25% on 9 December)."
+        ],
+        "tags": [
+          "tech",
+          "geopolitics",
+          "equities"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "Imperial is a live public-to-private UK situation with a 24 Dec deadline: expect large cash acquisition financing (bridge loans and later bonds), defence and fairness-opinion mandates, and a template for consortium 'buy-and-split' deals in other mature sectors.",
+      "Oracle's $13bn refund widens the AI capex funding gap, so expect more IG bond issuance, private credit and data-centre project finance, but wider CDS spreads mean costlier debt and tougher ratings conversations for hyperscaler borrowers.",
+      "Tightening US chip and cloud rules raise CFIUS and export-licence risk on cross-border tech M&A, and together with a hiking Fed and weak AI stocks, may push back tech IPOs and leveraged deals into 2027."
+    ],
+    "left_field_question": "If Altria already sells most US cigarettes, why would it let Japan Tobacco take Imperial's US business rather than keep it?",
+    "left_field_answer": "Because buying ITG would hand Altria too large a share of the US market and invite a lengthy antitrust fight that could sink the deal. Splitting the assets by geography gives each buyer the piece regulators will approve, and the more certain the deal is to close, the more the bidders can afford to pay."
+  },
+  {
     "id": "2026-12-15",
     "date": "2026-12-15",
     "market_snapshot": "Mon: S&P 500 ~-1% (lowest close since late Nov) · Nvidia -3.1% to $123.60 · US 10y ~4.86% · 2y ~4.72% · Brent ~$85 · WTI ~$77 · Tue: MSCI Asia ex-Japan -1.4% · Kospi -2.4% · Nikkei ~-0.8% · USD/JPY ~161.9 · S&P futures +0.3% · ft.com not reachable; stories and figures from secondary outlets, approximate",
