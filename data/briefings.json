@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-17",
+    "date": "2026-12-17",
+    "market_snapshot": "Wed: S&P 500 +1.2% to 6,974 · Nasdaq +1.5% · Dow +0.4% · Philly chip index ~+6% · Micron ~+8% · US 10y ~4.90-4.93% · Dollar index ~106.4-106.6 (highest since Mar 2025) · Brent settled $86.18 (+3.6%), ~$88 early Thu · Fed Jan hike ~80% priced · Thu: BoE and ECB decisions, BoJ Fri · ft.com not reachable; figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Attacks on oil tankers in the Gulf push oil prices sharply higher",
+        "simple": "Several oil tankers were hit near Iraq, Saudi Arabia and the Strait of Hormuz, so traders fear oil shipments will be disrupted and oil got more expensive.",
+        "interview_line": "The tanker attacks put a geopolitical risk premium back into oil just as central banks are fighting energy-driven inflation, which makes their job harder.",
+        "detail": [
+          "Brent crude (the global benchmark oil price) settled at $86.18 on Wednesday, up ~3.6%, and traded around $88 early Thursday after a third tanker carrying Iraqi crude was attacked.",
+          "The Strait of Hormuz is a chokepoint (a narrow shipping lane that a large share of seaborne oil must pass through); Iran's Revolutionary Guards said four tankers were on fire there, and a tanker off Djibouti reportedly sank.",
+          "A US EIA inventory draw (a fall in stored crude, reported by the Energy Information Administration) of ~2.1m barrels added support, though fears of a 2027 supply glut (more oil produced than consumed) capped gains.",
+          "Higher shipping risk lifts war-risk insurance premiums and freight rates (the cost of chartering tankers), which feeds through to fuel costs and headline inflation."
+        ],
+        "tags": [
+          "energy",
+          "geopolitics",
+          "commodities"
+        ]
+      },
+      {
+        "headline": "Britain's and Europe's central banks are expected to raise interest rates today, with Japan likely tomorrow",
+        "simple": "The Bank of England and the European Central Bank are both expected to make borrowing more expensive today to fight rising prices, and Japan's central bank is likely to follow on Friday.",
+        "interview_line": "With the Fed, ECB, BoE and BoJ all hiking at once, the cheap-money backdrop is gone, and that is pushing the dollar and bond yields up together.",
+        "detail": [
+          "The ECB is expected to raise its deposit rate (the rate it pays banks on overnight deposits, its main policy tool) by 25bp (basis points; 100bp = 1 percentage point) to 2.75%; the BoE is expected to lift Bank Rate from 4% to 4.25%, though a Reuters poll was split.",
+          "The BoJ is expected to raise its policy rate to 1.5%, a 31-year high, on Friday; Japanese hikes can trigger unwinding of the yen carry trade (borrowing cheaply in yen to invest in higher-yielding assets abroad).",
+          "In the US, hot core PPI (producer prices excluding food and energy, an early signal of inflation) pushed Fed funds futures to price ~80% odds of a January hike after the Fed's December move.",
+          "The dollar index (DXY, the dollar against a basket of six major currencies) hit ~106.6, its highest since March 2025, and the 10-year Treasury yield is around 4.9%."
+        ],
+        "tags": [
+          "rates",
+          "central banks",
+          "fx"
+        ]
+      },
+      {
+        "headline": "Apple signs an $8.5bn deal to buy US-made memory chips from Micron",
+        "simple": "Apple agreed to buy $8.5bn of memory chips made in Micron's Virginia factory for its own phone modems. Micron's shares jumped and chip stocks rallied.",
+        "interview_line": "Apple locking in US-made memory years ahead shows how tight chip supply is and how big buyers are using long-term contracts to secure it, while reducing reliance on Asian factories.",
+        "detail": [
+          "The multi-year offtake agreement (a contract to buy a set amount of a supplier's future output) covers specialised memory for Apple's in-house 5G modems, produced in Manassas, Virginia, from 2028 to beyond 2030.",
+          "It is a reshoring (moving production back to the home country) win for the CHIPS Act (the US law subsidising domestic chip factories), which already funded Micron's Manassas expansion.",
+          "Micron rose ~8% to ~$802 ahead of its Thursday earnings, and the Philadelphia Semiconductor Index (SOX, a benchmark of US-listed chip stocks) jumped ~6%, reversing two days of losses.",
+          "Apple shares slipped slightly as investors worry that a memory supercycle (a period of tight supply and rising chip prices) will squeeze its gross margins (revenue minus direct costs, as a share of revenue)."
+        ],
+        "tags": [
+          "tech",
+          "semiconductors",
+          "supply chain"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "Synchronised hikes and a ~4.9% US 10-year raise the cost of acquisition financing, so leveraged buyouts and debt-funded M&A get harder to underwrite, while strategic, cash-rich buyers gain an edge over sponsors.",
+      "Oil back near $88 on Gulf attacks supports energy-sector cash flows and upstream M&A, but volatile prices widen bid-ask gaps on valuations and make commodity-linked deals harder to price.",
+      "Long-term supply deals like Apple-Micron point to more capital raising, project finance and government-backed financing for US fabs, plus semiconductor supply-chain M&A as companies lock in capacity."
+    ],
+    "left_field_question": "If the BoJ hikes and the yen strengthens, why might that hurt US tech stocks and credit markets?",
+    "left_field_answer": "Investors have long borrowed cheaply in yen to buy higher-yielding assets abroad (the carry trade). If Japanese rates rise and the yen strengthens, those trades become loss-making and get unwound, forcing sales of popular holdings like US tech and credit. That is what happened in August 2024, when a modest BoJ hike helped trigger a sharp global sell-off."
+  },
+  {
     "id": "2026-12-16",
     "date": "2026-12-16",
     "market_snapshot": "Tue: Dow -1.6% to 47,714 (now down for 2026) · S&P 500 -1.3% to 6,893 · Nasdaq -0.9% · Oracle +9.9% · US 10y ~4.86-4.88% · 2y ~4.69% · Brent ~$84 · WTI ~$77 · Wed: MSCI Asia-Pac ~-1.9% (lowest since April) · Nikkei -0.3% · Hang Seng -0.8% · BoJ expected to hike to 1.5% Thu-Fri · ft.com not reachable; stories and figures from secondary outlets, approximate",
