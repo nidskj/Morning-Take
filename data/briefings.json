@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-18",
+    "date": "2026-12-18",
+    "market_snapshot": "Thu: S&P 500 +3.2% to 7,197 · Nasdaq +4.1% · Dow +2.2% · Nvidia +11.8% · US 10y ~4.97% (+8bp) · Dollar index ~106.0 (-0.5%) · Brent ~$87.5-89.7 (up on Red Sea/Gulf tanker attacks) · Fri: BoJ hiked to 1.5%, USD/JPY ~161 · ft.com not reachable; figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Central banks split: Europe and Japan raise rates, but the Bank of England surprises by holding",
+        "simple": "The European Central Bank and Japan's central bank made borrowing more expensive, but the Bank of England kept rates unchanged when most people expected a rise.",
+        "interview_line": "The BoE's 5-4 surprise hold shows central banks are no longer moving in lockstep — the UK is betting the oil shock fades, while the ECB thinks it's sticking.",
+        "detail": [
+          "The ECB raised its deposit rate (the rate it pays banks on overnight cash, its main policy tool) by 25bp (basis points; 100bp = 1 percentage point) to 2.75%, its third hike of 2026, saying the Iran-war energy shock has proved more persistent.",
+          "The BoE's MPC (Monetary Policy Committee, the nine-member rate-setting panel) voted 5-4 to hold at 4% despite markets pricing (implying through futures prices) over an 80% chance of a hike; Bailey cited lower energy prices and limited second-round effects (energy costs feeding into wages and other prices).",
+          "On Friday the BoJ (Bank of Japan) hiked 25bp to 1.5%, the highest since 1995, on a 7-2 vote; Ueda gave no forward guidance (signals about future moves), and the yen weakened back to ~161 per dollar, near levels where intervention (the government buying yen to prop it up) becomes a risk.",
+          "Divergence (central banks moving in different directions) weakened the pound and dollar against the euro and makes cross-border financing costs harder to predict."
+        ],
+        "tags": [
+          "rates",
+          "fx",
+          "central-banks"
+        ]
+      },
+      {
+        "headline": "Nvidia jumps 12% and drags Wall Street to its best day in weeks",
+        "simple": "Nvidia's shares shot up after reports that Anthropic may borrow about $17bn to buy its chips and signs the US could let it sell more chips to China.",
+        "interview_line": "Thursday's rally shows AI sentiment swings on financing headlines — vendor-backed deals like Anthropic's keep demand going, but they also tie the chipmaker's risk to its customers'.",
+        "detail": [
+          "Anthropic is reportedly exploring ~$17bn of financing to buy Nvidia chips, seen as the first deal under Nvidia's $500bn AI infrastructure financing programme (vendor financing — the seller helping fund the buyer's purchase).",
+          "President Trump signalled wider chip exports to China, easing export-control (government licence rules on selling sensitive tech abroad) fears that had pushed Nvidia to a 19-month low earlier in the week.",
+          "The S&P 500 rose 3.2% and the Nasdaq 4.1%, with all 11 sectors up, a relief rally (a sharp bounce after heavy selling) after weeks of worries about AI capex (capital expenditure — spending on data centres and chips) and valuations.",
+          "10-year Treasury yields still rose ~8bp to ~4.97%, so the rally came despite tighter financial conditions (the overall cost and availability of money)."
+        ],
+        "tags": [
+          "tech",
+          "equities",
+          "ai"
+        ]
+      },
+      {
+        "headline": "Imperial Brands rejects a third, bigger takeover offer worth £28.8bn",
+        "simple": "Tobacco firm Imperial Brands said no again to Altria and Japan Tobacco, who offered about £38 a share to buy it and split it between them.",
+        "interview_line": "Three rejected bids and a Christmas Eve deadline make Imperial a classic public-to-public standoff — the board is betting the bidders will pay up rather than walk.",
+        "detail": [
+          "The cash proposal of ~£38/share values Imperial at ~£28.8bn ($36.7bn), a 25.4% premium (the amount above the undisturbed share price before bid news) to £30.30 on 25 November.",
+          "The bidders plan a break-up (splitting a company's businesses between buyers): Japan Tobacco would take Imperial's US business and Altria the rest — a consortium bid (multiple buyers bidding together).",
+          "Under the UK Takeover Code's put-up-or-shut-up rule (a deadline to make a firm offer or walk away for six months), Altria must announce a formal offer or withdraw by 24 December.",
+          "The board called the bid one that 'significantly undervalues' the company but said it is open to further proposals — a signal it wants a higher price rather than a defence at all costs."
+        ],
+        "tags": [
+          "m&a",
+          "consumer",
+          "uk"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "Policy divergence between the BoE, ECB and BoJ complicates cross-currency acquisition financing and hedging — a bigger issue for cross-border M&A pricing into Q1.",
+      "Anthropic's potential $17bn chip financing shows demand for structured/vendor financing in AI infrastructure — a growing pipeline for leveraged finance and private credit teams.",
+      "Imperial is a live UK public M&A mandate with a 24 Dec PUSU deadline; a successful break-up consortium bid would be a template for other carve-up deals in mature consumer sectors."
+    ],
+    "left_field_question": "If the Bank of England holds while the ECB keeps hiking, what happens to UK M&A?",
+    "left_field_answer": "A weaker pound against the euro makes UK companies cheaper for European and dollar-based buyers, which supports inbound bids like Altria/JT for Imperial. Lower relative UK rates also keep sterling financing cheaper. The risk is that if UK inflation proves sticky, the BoE has to catch up later and those financing assumptions break."
+  },
+  {
     "id": "2026-12-17",
     "date": "2026-12-17",
     "market_snapshot": "Wed: S&P 500 +1.2% to 6,974 · Nasdaq +1.5% · Dow +0.4% · Philly chip index ~+6% · Micron ~+8% · US 10y ~4.90-4.93% · Dollar index ~106.4-106.6 (highest since Mar 2025) · Brent settled $86.18 (+3.6%), ~$88 early Thu · Fed Jan hike ~80% priced · Thu: BoE and ECB decisions, BoJ Fri · ft.com not reachable; figures from secondary outlets, approximate",
