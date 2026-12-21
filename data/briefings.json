@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-21",
+    "date": "2026-12-21",
+    "market_snapshot": "Fri: S&P 500 +1.5% to 7,301 · Nasdaq +1.9% · Dow +1.2% · VIX 17.4 (-15%) · US 10y ~4.97% · Mon Asia: Nikkei +1.6%, Kospi +2-2.7% · Brent ~$90.5 (+0.6%) · USD/JPY ~161.8 · ft.com not reachable; figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Lenders get tougher with OpenAI over loans to buy AI chips",
+        "simple": "Banks and private lenders want OpenAI to pay back its chip loans faster, because they are less sure it can afford all its spending.",
+        "interview_line": "Lenders asking OpenAI for three-year rather than five-year loans shows credit markets are starting to put a price on AI spending risk, even while stock markets keep rallying.",
+        "detail": [
+          "According to the FT, some lenders want a tenor (the length of time before a loan must be repaid) of three years instead of five on debt secured against GPUs (the specialised chips used to train and run AI models).",
+          "Private credit (lending by investment funds rather than banks) providers want loans fully amortised (paid down to zero) before the chip leases end, which protects them if used chips lose value quickly; this is depreciation (the drop in an asset's value over time).",
+          "OpenAI has no credit rating (an agency's grade of how likely a borrower is to repay), which limits who can lend to it; reports put its projected 2026 cash burn (cash spent beyond what it brings in) at about $45bn.",
+          "Suppliers such as Nvidia, Broadcom and CoreWeave may need to provide credit support (guarantees or backstops that cover the lender if the borrower defaults) to get deals done, raising their own exposure to OpenAI. Terms are still being negotiated."
+        ],
+        "tags": [
+          "credit",
+          "tech",
+          "ai"
+        ]
+      },
+      {
+        "headline": "Part of Anthropic's $45bn West Virginia data centre site collapsed before work stopped",
+        "simple": "Strong winds knocked down part of the steel frame at a huge data centre being built for Anthropic. The builder, Nscale, did not make it public, and work had already stopped because it was short of money.",
+        "interview_line": "The collapse itself is small, but it adds to the doubts about whether Nscale can raise the money for a $45bn project by Anthropic's February deadline.",
+        "detail": [
+          "The FT reports that high winds brought down part of a steel frame at Nscale's Monarch campus in early December, damaging a crane and forklifts, days before construction was paused. Nscale is investigating and called it a \"localised incident\".",
+          "Anthropic agreed to pay about $45bn over six years for roughly 460MW (megawatts, a measure of how much power the site can supply to computers) of capacity at the site.",
+          "Work stopped because project finance (a loan repaid from the project's own future income rather than by the parent company) is not yet closed; Nscale had been seeking a credit backstop (a guarantee from a stronger party, here Nvidia) and is aiming to close in Q1 2027.",
+          "Anthropic can terminate the contract if Nscale misses the February financing or delivery milestones (agreed deadlines in the contract), and the FT has reported that Nscale's board is considering selling the site to raise capital."
+        ],
+        "tags": [
+          "ai",
+          "infrastructure",
+          "project-finance"
+        ]
+      },
+      {
+        "headline": "Oil climbs above $90 as Houthi threats to Saudi ports keep supply fears high",
+        "simple": "Oil prices rose again because the Houthis in Yemen keep threatening Saudi Arabia's Red Sea ports, which is now the main way Saudi oil gets out while the Gulf route is disrupted.",
+        "interview_line": "With Hormuz largely shut, Saudi Arabia's Red Sea ports are the world's oil safety valve — so any threat to them keeps oil near $90 and makes inflation harder for central banks to beat.",
+        "detail": [
+          "Brent (the main global oil price benchmark) rose about 0.6% to ~$90.5 early Monday after gaining around 6% last week, as Middle East tensions flared.",
+          "With the Strait of Hormuz (the narrow Gulf channel that normally carries about a fifth of world oil) largely closed, Saudi Arabia sends most exports west via the East-West pipeline to Yanbu on the Red Sea.",
+          "The Houthis have named Jeddah, Jazan and Yanbu as potential targets; analysts estimate a successful hit on Yanbu or the pipeline could add $10+ a barrel within days, a jump in the risk premium (the extra price traders pay to insure against supply disruption).",
+          "Higher oil feeds headline inflation (overall price rises including food and energy), supporting hawkish (in favour of higher interest rates) central banks: the Fed hiked to 4.00-4.25% this month and the BoJ to 1.5% on Friday."
+        ],
+        "tags": [
+          "energy",
+          "geopolitics",
+          "rates"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "Tighter terms on OpenAI's chip loans signal that AI infrastructure financing is repricing — more work for leveraged finance, private credit and structured finance teams, but at shorter tenors and with more supplier guarantees.",
+      "Nscale's stalled Monarch project and possible site sale point to distressed or forced M&A in data centres and neoclouds; expect more asset sales, recapitalisations and sale-leasebacks in 2027.",
+      "Oil near $90 keeps energy-sector cash flows strong (supporting upstream and midstream M&A), while higher-for-longer rates raise acquisition financing costs for everyone else."
+    ],
+    "left_field_question": "If lenders are getting nervous about AI companies while AI stocks are hitting records, which market do you believe?",
+    "left_field_answer": "I'd pay more attention to the lenders, because they only get their money back and don't share the upside, so they price downside risk more strictly. Equity investors can stay optimistic about long-term growth, but if debt for chips and data centres gets shorter and more expensive, the buildout slows, and that eventually feeds back into equity valuations. The split is usually resolved by credit tightening first."
+  },
+  {
     "id": "2026-12-18",
     "date": "2026-12-18",
     "market_snapshot": "Thu: S&P 500 +3.2% to 7,197 · Nasdaq +4.1% · Dow +2.2% · Nvidia +11.8% · US 10y ~4.97% (+8bp) · Dollar index ~106.0 (-0.5%) · Brent ~$87.5-89.7 (up on Red Sea/Gulf tanker attacks) · Fri: BoJ hiked to 1.5%, USD/JPY ~161 · ft.com not reachable; figures from secondary outlets, approximate",
