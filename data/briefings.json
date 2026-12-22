@@ -1,5 +1,66 @@
 [
   {
+    "id": "2026-12-22",
+    "date": "2026-12-22",
+    "market_snapshot": "Mon: S&P 500 +0.7% to 7,349 · Nasdaq +0.5% · Dow +0.45% to ~49,800 · US 10y ~5.01% · Brent ~$90.6 (+0.7%) · Tue Asia (intraday): Nikkei ~-0.4%, Kospi down ~1.4-2% · USD/JPY ~161.7 · ft.com not reachable; figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "US Congress votes to make it harder to sell advanced chips and chipmaking machines to China",
+        "simple": "US lawmakers passed a bill putting tighter checks on selling powerful computer chips, and the machines that make them, to China. President Trump still has to decide whether to sign it.",
+        "interview_line": "The interesting part of the chip bill is who got hit: Nvidia barely moved, but equipment makers like ASML and Tokyo Electron fell about 3%, because they rely heavily on Chinese buyers.",
+        "detail": [
+          "The House passed the Export Controls Modernization Act 331-0 on Monday under suspension of the rules (a fast-track process needing a two-thirds majority), after the Senate approved it unanimously on Sunday.",
+          "It tightens export licensing (government permission needed before a sale abroad), gives Congress oversight of advanced chip sales to China and adds chip tracking to stop diversion (goods being secretly rerouted to banned buyers). It is not a blanket ban.",
+          "It also targets semiconductor capital equipment (the machines used to manufacture chips) and presses allies such as the Netherlands and Japan to align their rules, an example of extraterritorial reach (one country's rules affecting firms in others).",
+          "ASML fell about 3% in early Tuesday trading and Tokyo Electron about 3%; the risk is revenue concentration (relying on one market for a large share of sales), with China reported to be at least a third of Tokyo Electron's revenue."
+        ],
+        "tags": [
+          "tech",
+          "geopolitics",
+          "regulation"
+        ]
+      },
+      {
+        "headline": "The US government's 10-year borrowing cost climbs back above 5%",
+        "simple": "The US government now has to pay more than 5% a year to borrow for ten years. That pushes up the cost of mortgages and company loans too.",
+        "interview_line": "With the 10-year back above 5%, every deal has to clear a higher bar, yet stocks have risen four days running, so investors are betting on growth more than worrying about rates.",
+        "detail": [
+          "The 10-year Treasury yield (the annual return investors get for lending to the US government for ten years) closed around 5.01% on Monday, its first close above 5% since early December. The two-year, which tracks Fed expectations more closely, was about 4.86%.",
+          "Futures (contracts that show what traders expect) imply more than an 80% chance of another 25bp (basis points; 100bp = 1 percentage point) Fed hike in January, after December's increase to 4.00-4.25%.",
+          "Part of the move is rotation (investors shifting money from one asset type to another) out of bonds and into shares: the S&P 500 rose for a fourth day but is still about 6% below its October peak.",
+          "A higher risk-free rate (the return on the safest investment, used as the base for valuing everything else) lowers DCF valuations (discounted cash flow: what future cash is worth today). Wednesday's US inflation data is the next test."
+        ],
+        "tags": [
+          "rates",
+          "credit",
+          "macro"
+        ]
+      },
+      {
+        "headline": "Anthropic expects AI that can improve itself by next summer, FT reports",
+        "simple": "The FT says Anthropic, the company behind Claude, thinks AI could start making itself better without human help as early as next summer. This is a forecast, not a fact.",
+        "interview_line": "If AI labs really believe this timeline, it explains why they are spending so heavily now, but lenders and investors should treat it as a forecast from a company with a stake in the outcome.",
+        "detail": [
+          "The FT cites internal estimates pointing to recursive self-improvement (AI that builds better versions of itself, which then do the same) as early as summer 2027. Reuters said it could not immediately verify the report.",
+          "The same report says the company expects models able to do the most economically valuable work by mid-2027, which would bring forward the payback period (time taken to earn back an investment) on AI spending if it proved right.",
+          "Anthropic is reported to be testing a waiting period before new models help build their successors, a form of AI governance (rules and checks on how AI is developed); reports differ on the details.",
+          "For investors the flip side is obsolescence risk (the chance that assets lose value because something better replaces them): faster progress could shorten the useful life of chips, data centres and some software businesses."
+        ],
+        "tags": [
+          "ai",
+          "tech"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "M&A is still getting done at 5% yields: Trane agreed on Monday to buy data-centre cooling maker Baltimore Aircoil for $6.75bn (16.3x forecast 2027 EBITDA, net of tax benefits), funded with cash and debt.",
+      "Higher Treasury yields raise all-in borrowing costs, squeezing LBO returns and pushing issuers to time bond deals around Wednesday's inflation data and the January Fed meeting.",
+      "Tighter chip rules make cross-border semiconductor deals harder to clear and add China-revenue risk to due diligence and valuations."
+    ],
+    "left_field_question": "If AI really could improve itself by next summer, would you rather own the AI lab, the chipmaker or the company that cools the data centre?",
+    "left_field_answer": "I'd lean towards the cooling company, because every lab needs cooling whoever wins the AI race, and it is less exposed to export rules than chipmakers. The catch is price: Trane is paying about 16 times forecast earnings (EBITDA) for Baltimore Aircoil, so a lot of growth is already baked in. If AI spending slows, cooling orders would fall too."
+  },
+  {
     "id": "2026-12-21",
     "date": "2026-12-21",
     "market_snapshot": "Fri: S&P 500 +1.5% to 7,301 · Nasdaq +1.9% · Dow +1.2% · VIX 17.4 (-15%) · US 10y ~4.97% · Mon Asia: Nikkei +1.6%, Kospi +2-2.7% · Brent ~$90.5 (+0.6%) · USD/JPY ~161.8 · ft.com not reachable; figures from secondary outlets, approximate",
