@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-23",
+    "date": "2026-12-23",
+    "market_snapshot": "Tue: S&P 500 -0.4% to 7,318 · Nasdaq -1.1% · Dow flat at ~49,781 · US 10y ~5.01% · Brent +3.6% to $93.90, Wed ~$93.4 (-0.5%) · Wed Asia (intraday): Nikkei ~-1.2% · USD/JPY ~161.7 · ft.com not reachable; figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Nvidia's credit score is cut over how the company is run",
+        "simple": "A major ratings agency says Nvidia is slightly riskier to lend to. The worry is weak oversight at the top and possible illegal chip exports, not a lack of money.",
+        "interview_line": "What stands out about the Nvidia downgrade is that the finances are still strong: it was cut for governance, and that matters because Nvidia's guarantees support a lot of other companies' AI borrowing.",
+        "detail": [
+          "S&P Global Ratings cut Nvidia's issuer credit rating (a score of how likely a company is to repay its debts) one notch from AA to AA- on Tuesday. That is still high investment grade (the safer category of borrowers).",
+          "The outlook is negative (another cut is possible). S&P cited weak executive oversight and risk management, following a scandal involving the CEO, plus potential export-control violations (selling restricted goods abroad without permission).",
+          "Nvidia has guarantees (promises to pay if a partner cannot) reported at up to $118bn on partners' AI data centre obligations. A weaker guarantor could raise the cost of capital (what it costs to raise money) for smaller AI cloud firms.",
+          "Nvidia shares closed down about 4.6%, though they were already falling before the cut; reports said bonds moved only modestly. Moody's still rates it Aa1, creating a split rating (agencies disagreeing on the same borrower)."
+        ],
+        "tags": [
+          "credit",
+          "tech",
+          "ai"
+        ]
+      },
+      {
+        "headline": "Oil jumps to about $94 after attacks on tankers and Saudi energy sites",
+        "simple": "Oil got nearly 4% more expensive on Tuesday after reported attacks on ships and energy sites in the Middle East. It slipped a little on Wednesday after President Trump said there was no immediate plan to attack Iran.",
+        "interview_line": "Oil near $94 matters beyond energy companies, because it could keep inflation high and make it harder for the Fed to stop raising rates.",
+        "detail": [
+          "Brent (the main international oil price benchmark) settled at $93.90 on Tuesday, up about 3.6%, then eased to around $93.4 on Wednesday. It is up roughly 50% this year.",
+          "Iran's Revolutionary Guards said four tankers were hit in the Strait of Hormuz (the narrow Gulf shipping route for much of the world's oil), and Houthi forces claimed strikes on Saudi sites. The US military has often disputed Iran's tanker claims.",
+          "The move reflects a geopolitical risk premium (extra price paid in case conflict cuts supply). Actual flows have held up so far, with Saudi exports at about 6.3m barrels a day in October, the highest since February.",
+          "Today's US PCE report (the Fed's preferred inflation measure) is expected to show prices up 3.7% on the year. Markets were pricing in (already assuming) roughly an 83% chance of a January rate rise."
+        ],
+        "tags": [
+          "energy",
+          "geopolitics",
+          "macro"
+        ]
+      },
+      {
+        "headline": "SAP wants to buy French software start-up Pigment for about €3bn",
+        "simple": "SAP, the German business software giant, is in talks to buy Pigment, a Paris company whose tools help businesses plan and budget. The FT puts the price at about €3bn, but nothing is signed yet.",
+        "interview_line": "SAP paying around 30 times recurring revenue for Pigment shows big software companies would rather buy AI products than risk being overtaken by them.",
+        "detail": [
+          "SAP confirmed exclusive talks (the seller agrees not to negotiate with anyone else for a period) on Tuesday but gave no price. The FT reported about €3bn ($3.2bn); CNBC's source said about $3bn.",
+          "Pigment has said its ARR (annual recurring revenue: subscription income expected each year) passed $100m, implying a multiple (price divided by a financial measure) of up to about 30x.",
+          "The price is about 30% or more above the $2.3bn valuation in Pigment's October Series E (a late-stage private funding round). It would be SAP's biggest deal since its $8bn purchase of Qualtrics.",
+          "Closing (when ownership actually changes hands) is expected in the first half of 2027, subject to regulators and works council consultation (a required discussion with employee representatives)."
+        ],
+        "tags": [
+          "m&a",
+          "tech",
+          "ai"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "Strategic buyers are still paying up for AI software: SAP-Pigment could prompt more bids for private European tech companies and gives owners an alternative to an IPO.",
+      "Nvidia's downgrade may make lenders ask for tighter terms or more support on AI data centre financings that lean on its guarantees.",
+      "Oil near $94 helps energy producers' cash flow and deal capacity, but hurts fuel-heavy sectors and could keep borrowing costs high for LBOs and refinancings."
+    ],
+    "left_field_question": "If Nvidia has plenty of cash, why should anyone care that its credit rating was cut?",
+    "left_field_answer": "Because Nvidia effectively lends its good name to others by guaranteeing obligations for AI data centres. If that name is worth a little less, weaker companies relying on it may pay more to borrow, even if Nvidia itself barely notices. It also shows that ratings measure how a company is run, not just how much cash it has."
+  },
+  {
     "id": "2026-12-22",
     "date": "2026-12-22",
     "market_snapshot": "Mon: S&P 500 +0.7% to 7,349 · Nasdaq +0.5% · Dow +0.45% to ~49,800 · US 10y ~5.01% · Brent ~$90.6 (+0.7%) · Tue Asia (intraday): Nikkei ~-0.4%, Kospi down ~1.4-2% · USD/JPY ~161.7 · ft.com not reachable; figures from secondary outlets, approximate",
