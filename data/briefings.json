@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-24",
+    "date": "2026-12-24",
+    "market_snapshot": "Wed: S&P 500 +0.8% to 7,378 · Nasdaq +1.1% · Dow +0.65% to 50,106 · US 10y ~5.02% · Brent -3.5% to $90.65 · Thu Asia: Nikkei ~+0.8% · USD/JPY ~162 · ft.com not reachable; figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Nissan restarts merger talks with Honda, FT reports",
+        "simple": "Nissan is running through its cash and is looking for help from its Japanese rivals. The FT says it has reopened early talks about combining with Honda, two years after the first attempt fell apart.",
+        "interview_line": "What's changed since the first Nissan-Honda attempt is Nissan's bargaining position: it's worth only about $6bn and has big debts due in 2027, so it may have to accept terms it refused last time.",
+        "detail": [
+          "The FT says the talks are at an early stage, and neither company has confirmed them. The first attempt collapsed in February 2025 after Honda proposed making Nissan a wholly owned subsidiary (a company fully controlled by another).",
+          "Nissan reportedly had negative free cash flow (more cash going out than coming in) of about ¥493bn in the six months to September. It faces roughly ¥600bn of bond servicing (interest and repayments on its debt) in 2027.",
+          "Nikkei separately reported talks with Toyota on supplying hybrid technology and a possible equity stake (part-ownership). Toyota said it is not currently considering a capital alliance (a tie-up where one firm invests in the other).",
+          "Nissan shares rose as much as about 15% in Tokyo on Thursday, from a market capitalisation (total value of its shares) of about ¥949bn at Wednesday's close. Honda and Toyota shares fell in early reports."
+        ],
+        "tags": [
+          "m&a",
+          "autos",
+          "japan"
+        ]
+      },
+      {
+        "headline": "US and China extend their trade truce by six months",
+        "simple": "The US and China have agreed not to restart their trade fight until at least 10 July 2027. The truce was due to run out on 10 January.",
+        "interview_line": "The truce extension removes the January cliff edge, but I'd call it a pause rather than a fix, because the chip bill on Trump's desk could still set off a new fight.",
+        "detail": [
+          "Treasury Secretary Bessent and Trade Representative Greer announced the extension on Wednesday, and China's commerce ministry confirmed it on Thursday. It prolongs the Busan agreement (the October 2025 Trump-Xi deal that eased trade tensions).",
+          "The announcement gave no new commitments on tariffs (taxes on imports), rare earths (minerals vital for chips, magnets and defence) or farm purchases.",
+          "Trump has not said whether he will sign or veto (block) the bill tightening export controls (limits on what can be sold abroad) on AI chips and chipmaking machines. Beijing has threatened countermeasures if it becomes law.",
+          "Markets had a relief rally (a rise because a feared event was avoided): the Dow closed back above 50,000 and Nvidia gained about 4%. Lower oil prices also helped."
+        ],
+        "tags": [
+          "geopolitics",
+          "trade",
+          "tech"
+        ]
+      },
+      {
+        "headline": "A key measure of US price rises hits its highest since 2023",
+        "simple": "Leaving out food and energy, US prices rose 3.4% over the past year, slightly more than expected. That makes it more likely that borrowing gets more expensive again in January.",
+        "interview_line": "Overall inflation eased slightly, but the underlying measure hit 3.4%, which suggests price pressure goes beyond oil and supports another Fed rise in January.",
+        "detail": [
+          "Core PCE (the Fed's preferred inflation gauge, excluding food and energy) rose 3.4% on the year in November, up from 3.3% and above the 3.3% forecast. Headline PCE (including everything) eased to 3.8% from 3.9%.",
+          "The monthly picture was softer: core rose 0.2% after 0.3% in October. Base effects (comparisons with unusual prices a year ago) can push the annual rate up even when monthly rises slow.",
+          "Real consumer spending (spending after removing price rises) grew 0.3% after a 0.1% fall in October, so higher rates have not yet stopped shoppers.",
+          "The 10-year Treasury yield (the return for lending to the US government for ten years) was about 5.02%. Futures (contracts showing what traders expect) implied roughly an 83-85% chance of a 25bp (0.25 percentage point) rise at the Fed's 26-27 January meeting."
+        ],
+        "tags": [
+          "rates",
+          "inflation",
+          "macro"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "A Nissan-Honda deal would mean major advisory roles, plus possible refinancing work around Nissan's 2027 debt; it could also push other carmakers towards mergers.",
+      "The truce extension gives companies a clearer six-month window for cross-border deals, though chip and tech deals still carry risk until Trump decides on the export bill.",
+      "Core inflation at 3.4% and a 10-year yield near 5% keep debt expensive, which limits what private equity can pay and may bring some bond sales forward before the January Fed meeting."
+    ],
+    "left_field_question": "If Nissan is short of cash, why would Honda want to merge with it instead of just waiting for it to get weaker?",
+    "left_field_answer": "Waiting could make Nissan cheaper, but it risks Toyota or a foreign buyer getting there first, or customers and suppliers walking away and leaving less worth buying. Honda also needs scale to share the cost of electric cars and software as Chinese rivals grow. The sensible route is to negotiate now but insist on control and a restructuring plan before committing."
+  },
+  {
     "id": "2026-12-23",
     "date": "2026-12-23",
     "market_snapshot": "Tue: S&P 500 -0.4% to 7,318 · Nasdaq -1.1% · Dow flat at ~49,781 · US 10y ~5.01% · Brent +3.6% to $93.90, Wed ~$93.4 (-0.5%) · Wed Asia (intraday): Nikkei ~-1.2% · USD/JPY ~161.7 · ft.com not reachable; figures from secondary outlets, approximate",
