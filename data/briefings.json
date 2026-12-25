@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-25",
+    "date": "2026-12-25",
+    "market_snapshot": "Thu (US half-day): S&P 500 +0.7% to 7,431 · Nasdaq +0.6% · Dow +0.9% to 50,539 · US 10y ~5.03% · Brent ~$88-91 (sources differ) · Fri: Nikkei -0.6% to 60,247 · USD/JPY ~161.9 · US markets shut for Christmas · ft.com not reachable; figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Imperial Brands is ready to back a £30.2bn takeover after five offers",
+        "simple": "After turning down four lower offers, the tobacco firm says it would support £40 a share from Altria and Japan Tobacco. The buyers still have to make the offer official, and now have until 15 January.",
+        "interview_line": "Imperial's board held out from £36.40 to £40 a share, but the stock still traded below the offer price, which tells you investors see some risk that the deal doesn't complete.",
+        "detail": [
+          "The board said on 24 December it is 'minded to recommend' (likely to back, but not yet committed) £40 a share in cash. That depends on a firm offer (a formal, binding bid) and on agreeing the remaining terms.",
+          "The price is about a 32% premium (the extra paid over the share price before bid news) to £30.30 on 25 November. Earlier proposals of £36.40, £37.40, £38 and £38.50 were rejected.",
+          "The put-up-or-shut-up deadline (the UK rule forcing a bidder to make a firm offer or walk away) moved from 24 December to 15 January. The offer is described as 'best and final' (it can be raised only in limited cases, such as a rival bid).",
+          "Shares were reported at about £38.35 early on Thursday, a merger spread (the gap between the market price and the offer price) of roughly 4%. That reflects the wait for completion and the risk of failure."
+        ],
+        "tags": [
+          "m&a",
+          "consumer",
+          "uk"
+        ]
+      },
+      {
+        "headline": "Trump says he will sign the bill limiting chip sales to China",
+        "simple": "Trump says he won't block a new law making it harder to sell advanced computer chips to China, even though he thinks it could cause problems. China has threatened to hit back.",
+        "interview_line": "Trump saying he'll sign the chip bill settles whether it becomes law; what matters now is how strictly it's enforced and whether China retaliates despite the new trade truce.",
+        "detail": [
+          "Trump told NBC News on Thursday that he would not veto (block) the Export Controls Modernization Act, despite reservations. No signing had been reported at the time of writing.",
+          "The bill tightens export controls (limits on what can be sold abroad) on advanced AI chips and increases congressional oversight (checks by lawmakers) of the Commerce Department's licensing decisions (case-by-case permission to export).",
+          "Chip equipment makers (firms selling the machines that make chips) are exposed too: Applied Materials and Lam Research each fell about 5% on Monday. ASML warned the rules could weaken its ability to service machines in China.",
+          "The timing is awkward: Washington and Beijing extended their trade truce (a pause in new trade restrictions) by six months only a day earlier. China has promised countermeasures (retaliatory steps) but has not said what they would be."
+        ],
+        "tags": [
+          "tech",
+          "geopolitics",
+          "regulation"
+        ]
+      },
+      {
+        "headline": "US expects to sell $45bn of gas to Europe as Russian supplies are banned, FT reports",
+        "simple": "Europe is about to ban shipped gas from Russia, and the US wants to fill the gap. A US ambassador expects $45bn of sales through Belgium over 13 years.",
+        "interview_line": "The $45bn gas figure is an ambassador's forecast, not a signed contract, but it shows Europe swapping reliance on Russia for more reliance on the US.",
+        "detail": [
+          "Bill White, US ambassador to Belgium, gave the FT the forecast for LNG (liquefied natural gas: gas cooled into liquid so it can be shipped). It averages about $3.5bn a year, with some passing through Belgium to other countries.",
+          "The EU ban on Russian LNG under existing long-term contracts (multi-year supply deals) applies from 1 January 2027. That ends Russian group Novatek's use of the Zeebrugge terminal (a port site that receives and handles LNG).",
+          "White wants Chevron, ExxonMobil, ConocoPhillips and others to make a joint bid for that terminal capacity (the right to use a share of the site). The US embassy values the contract at nearly $1bn, running to 2039.",
+          "Terminal operator Fluxys says it must offer the space on a non-discriminatory basis (open to all bidders on equal terms). It plans short-term deals until April 2027 and a longer-term tender (a formal bidding process) starting in January."
+        ],
+        "tags": [
+          "energy",
+          "geopolitics",
+          "europe"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "Imperial would be one of the biggest UK takeovers of the year: advisory fees on both sides, likely acquisition financing, and further work splitting the business between two buyers.",
+      "The chip bill makes regulatory risk a bigger part of valuing semiconductor companies, and could slow deals that depend on Chinese sales or Chinese approval.",
+      "Replacing Russian gas supports financing for LNG terminals, ships and export plants, where long-term contracts give lenders predictable income to lend against."
+    ],
+    "left_field_question": "If Imperial's board is happy with £40 a share, why would anyone sell their shares in the market for about £38?",
+    "left_field_answer": "Because £38 today is certain and £40 later is not: there is no firm offer yet, and regulators and shareholders would still have a say. If the deal collapsed, the shares could fall back towards the £30 level seen before the bid. Selling hands that risk to merger arbitrage funds, which buy below the offer price and aim to earn the gap if the deal closes."
+  },
+  {
     "id": "2026-12-24",
     "date": "2026-12-24",
     "market_snapshot": "Wed: S&P 500 +0.8% to 7,378 · Nasdaq +1.1% · Dow +0.65% to 50,106 · US 10y ~5.02% · Brent -3.5% to $90.65 · Thu Asia: Nikkei ~+0.8% · USD/JPY ~162 · ft.com not reachable; figures from secondary outlets, approximate",
