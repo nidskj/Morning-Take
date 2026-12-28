@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-28",
+    "date": "2026-12-28",
+    "market_snapshot": "Mon: Nikkei -0.4% to ~60,031 · Kospi -1.6% to 5,160 · STOXX 600 +0.1% early · S&P 500 futures down 0.3-0.6% · US 10y ~5.02% · Brent ~$90 · USD/JPY ~162 · London shut; last US close Thu 24 Dec: S&P 500 7,431 · ft.com not reachable; figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "OpenAI's growth slows and it misses its own sales targets before a planned 2027 listing, FT reports",
+        "simple": "The maker of ChatGPT is still growing, but more slowly than it had planned. That makes it harder to persuade investors it is worth $1.25tn when it sells shares to the public next year.",
+        "interview_line": "OpenAI's problem isn't demand, it's that a $1.25tn price tag needs growth to speed up again just as it is slowing.",
+        "detail": [
+          "The FT, citing people familiar with the matter, says growth has cooled since annualised revenue (recent sales scaled up to a full year) reached about $50bn in the summer. Fourth-quarter results fell short of internal targets.",
+          "Cash burn (how much more cash goes out than comes in) was reported at $13.5bn in the latest quarter. Some outlets describe that figure as an operating loss (costs exceeding sales) instead, so treat it with care.",
+          "It is targeting an IPO (first sale of shares to the public) in the first half of 2027. At $1.25tn, the revenue multiple (company value divided by sales) is about 25 times annualised revenue.",
+          "It has about $600bn of computing and infrastructure commitments (spending it has signed up to) through 2030. President Greg Brockman has reportedly told staff to put revenue and efficiency ahead of user numbers."
+        ],
+        "tags": [
+          "tech",
+          "ipo",
+          "ai"
+        ]
+      },
+      {
+        "headline": "Japan's Sumitomo Mitsui considers taking control of India's Yes Bank",
+        "simple": "The Japanese bank already owns about a quarter of Yes Bank and says it may buy more. Reports say it wants more than half, in a plan worth about $8bn including what it has already invested.",
+        "interview_line": "Sumitomo Mitsui's interest in Yes Bank shows Japanese banks looking abroad for growth, but in India the regulator matters as much as the price.",
+        "detail": [
+          "SMFG said on 28 December it is considering buying more shares, but has not confirmed a size. Its banking arm SMBC holds 24.99%, a minority stake (less than half, so not outright control).",
+          "Reuters, citing two sources, reports a plan to buy a further 26% through an open offer (an Indian-style public offer to buy shares from all other investors), taking it to about 51%. Other reports say around 60%.",
+          "Nikkei puts the total at over 1.3tn yen, including the existing stake. Part would reportedly be a capital injection (new money paid into the bank itself), and Yes Bank's board meets on 30 December to discuss fundraising.",
+          "The Reserve Bank of India must approve a larger holding, and its voting cap (a limit on one shareholder's votes, whatever its stake) is 26%. Yes Bank shares rose about 6.6%."
+        ],
+        "tags": [
+          "m&a",
+          "banking",
+          "asia"
+        ]
+      },
+      {
+        "headline": "Trump won't sign the China chip bill, but it becomes law anyway",
+        "simple": "Three days after saying he would sign it, Trump said he won't, but he won't block it either. The limits on selling advanced computer chips to China are due to become law on 1 January.",
+        "interview_line": "Trump withholding his signature doesn't stop the chip law, but it signals to Beijing that he may enforce it reluctantly.",
+        "detail": [
+          "Trump said on Sunday he would neither sign nor veto (block) the Export Controls Modernization Act. He called it unnecessary and damaging to US-China relations. Both houses of Congress had passed it without opposition.",
+          "The law tightens export controls (limits on what can be sold abroad). It bars sales to China of advanced chips such as Nvidia's Blackwell, and requires Congress to be notified before certain export licences (government permission to sell) are approved.",
+          "Trump blamed the bill for China ending a pledge to buy US farm goods. Beijing has promised countermeasures (retaliatory steps) and is reportedly weighing tighter limits on rare earths (metals essential for electronics and motors).",
+          "Chip stocks fell: ASML lost about 1.7% in early trading and South Korea's Kospi index (its main share benchmark) fell 1.6%."
+        ],
+        "tags": [
+          "tech",
+          "geopolitics",
+          "regulation"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "OpenAI would be a landmark IPO for equity capital markets teams, but slower growth could mean a lower valuation, a smaller raise or a delay, and would affect pricing for other AI listings.",
+      "A Yes Bank deal would mean advisory work on the open offer and capital raise, and could encourage more Japanese buyers to seek control of Asian banks.",
+      "The chip law adds regulatory risk to semiconductor valuations and cross-border deals, especially where Chinese sales or Chinese approval matter."
+    ],
+    "left_field_question": "The US struck a port in Cuba this morning, yet markets barely moved. Why might investors shrug off a military strike?",
+    "left_field_answer": "Markets price the effect on profits, interest rates and commodity supply, not how dramatic the headline is. Cuba is a small economy and not a major oil exporter, so Brent hardly moved, unlike when tankers are attacked near the Strait of Hormuz. Holiday trading was also thin, so the calm could change if the conflict spreads."
+  },
+  {
     "id": "2026-12-25",
     "date": "2026-12-25",
     "market_snapshot": "Thu (US half-day): S&P 500 +0.7% to 7,431 · Nasdaq +0.6% · Dow +0.9% to 50,539 · US 10y ~5.03% · Brent ~$88-91 (sources differ) · Fri: Nikkei -0.6% to 60,247 · USD/JPY ~161.9 · US markets shut for Christmas · ft.com not reachable; figures from secondary outlets, approximate",
