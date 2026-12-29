@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-29",
+    "date": "2026-12-29",
+    "market_snapshot": "Tue: Nikkei +1.4% to ~60,756 · STOXX 600 +0.2% early · FTSE 100 +0.2% early to ~10,964 · Brent ~$91 (+1.2%) · US 10y ~5.03-5.07% · USD/JPY ~162.7 · Mon US close: S&P 500 -0.2% to 7,419 · Nasdaq -0.4% · Dow -0.1% · ft.com not reachable; figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Trump gives Cuba a 'short' window to negotiate after US strikes, FT reports",
+        "simple": "The US bombed a Cuban naval shipyard on Monday, and Trump says Cuba has little time to make a deal. Airlines have stopped flights there, but wider markets have mostly stayed calm.",
+        "interview_line": "Markets are treating the Cuba strikes as a local shock that hurts airlines and travel, not one that changes the outlook for the world economy.",
+        "detail": [
+          "This was reported as the FT's front-page lead. Trump said the first phase 'is not the end', while US officials told CBS no more strikes were planned, so the risk of escalation (the conflict getting bigger) is unclear.",
+          "American Airlines suspended Cuba flights through 1 January, and Delta and Southwest halted Monday services. Europe's air safety regulator, EASA, advised against using Cuban airspace and warned of spillover risk (problems spreading to nearby areas).",
+          "US stocks slipped on Monday in thin liquidity (few buyers and sellers, so prices move more easily). Europe's STOXX 600 (an index of 600 large European companies) rose about 0.2% early on Tuesday, though travel stocks lagged.",
+          "Oil is reacting to a different conflict. Brent (the global oil price benchmark) rose to about $91 after two tankers were hit near Oman, by the Strait of Hormuz (a narrow Gulf shipping route vital to oil exports)."
+        ],
+        "tags": [
+          "geopolitics",
+          "travel",
+          "energy"
+        ]
+      },
+      {
+        "headline": "China's building boom goes into reverse as local governments run short of money",
+        "simple": "China is spending less on things like roads and railways this year. Local governments are earning less from selling land and are using their money to pay off debts instead.",
+        "interview_line": "China used to build its way out of a slowdown, but with local governments paying down debt, that option is much weaker.",
+        "detail": [
+          "China's infrastructure spending was reported to be on the FT's front page. The FT article itself wasn't accessible, so the figures here come from other outlets citing official data.",
+          "Infrastructure investment fell 6% in the first 11 months of 2026. Total fixed-asset investment (spending on long-lasting things such as buildings, roads and machinery) fell 8.9%.",
+          "Local government income from land-use rights sales (selling developers the right to build on state-owned land) fell 22.5% to about 2.26tn yuan. Much of the money available is going on deleveraging (paying down debt).",
+          "Beijing plans more fiscal support (government spending and funding) in 2027, but analysts doubt it will quickly revive building. That matters for demand for commodities (raw materials such as iron ore and copper)."
+        ],
+        "tags": [
+          "china",
+          "infrastructure",
+          "commodities"
+        ]
+      },
+      {
+        "headline": "The US government is set to end the year paying over 5% to borrow for 10 years",
+        "simple": "Investors showed less interest than expected in lending to the US government on Monday, so it had to pay more. That matters because its borrowing cost affects what companies and homebuyers pay too.",
+        "interview_line": "With the US 10-year yield above 5%, every deal has to work harder, because debt costs more and future profits are worth less today.",
+        "detail": [
+          "The 10-year Treasury yield (the annual return investors get for lending to the US government for 10 years) is about 5.03-5.07%, depending on the source. CoinDesk says it could be the first year-end above 5% since 2001.",
+          "Monday's 2-year and 5-year auctions both tailed (sold at a higher yield than the market expected just beforehand), a sign of soft demand.",
+          "The 5-year sale reportedly had a bid-to-cover ratio (bids received divided by bonds sold) of 2.26, and both sales drew their weakest ratios in months. Holiday trading may have played a part.",
+          "The Federal Reserve has been raising rates to fight inflation (rising prices). Minutes (the written record) of its December meeting are due on Wednesday and may hint at what comes next."
+        ],
+        "tags": [
+          "rates",
+          "credit",
+          "macro"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "Yields above 5% raise the cost of new bonds and buyout loans, which can squeeze LBO returns (buyouts funded mostly by debt) and push buyers towards using shares or more of their own cash.",
+      "Dealflow has still been strong: LSEG counts about $5.1tn of global M&A in 2026 to 21 December, up 16%, driven by very large deals. Expensive debt is a key test for 2027.",
+      "Weaker Chinese building could weigh on miners and equipment makers, prompting disposals or mergers, while conflict risk may delay travel deals and support interest in energy and defence."
+    ],
+    "left_field_question": "The US has just bombed a country 90 miles from Florida, so why isn't everyone rushing to buy US government bonds as a safe haven?",
+    "left_field_answer": "Investors usually buy Treasuries when they are scared, but this time they seem more worried about inflation and how much the US is borrowing. They also see Cuba as a contained event, so there is little panic to begin with. If the conflict spread and threatened growth, that safe-haven buying could still return."
+  },
+  {
     "id": "2026-12-28",
     "date": "2026-12-28",
     "market_snapshot": "Mon: Nikkei -0.4% to ~60,031 · Kospi -1.6% to 5,160 · STOXX 600 +0.1% early · S&P 500 futures down 0.3-0.6% · US 10y ~5.02% · Brent ~$90 · USD/JPY ~162 · London shut; last US close Thu 24 Dec: S&P 500 7,431 · ft.com not reachable; figures from secondary outlets, approximate",
