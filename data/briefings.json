@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-30",
+    "date": "2026-12-30",
+    "market_snapshot": "Wed: Nikkei +0.5% to 61,060 (final 2026 close) · STOXX 600 +0.25% early to ~663.7 · FTSE 100 +0.3% early to ~10,974 · Brent below $89 (-0.7%) · US 10y ~5.06% · USD/JPY hit 162.05, yen up as much as 0.4% · Tue US close: S&P 500 -0.3% to 7,393 · Nasdaq -0.6% · Dow -0.1% · ft.com not reachable; figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Oracle lines up a $15.7bn loan from a chip supplier as lenders worry about AI debt",
+        "simple": "Oracle has arranged a big loan to buy AI chips, reportedly from Broadcom, which helps make them. Meanwhile, the FT is reported to say it has never cost more to insure against big AI companies failing to repay their debts.",
+        "interview_line": "When a supplier lends its customer the money to buy its own chips, it keeps AI spending going, but it also ties their risks together.",
+        "detail": [
+          "The Information reports that Broadcom is the lender and the chips are OpenAI's custom Jalapeño design. Semafor named Nvidia earlier in December. This is vendor financing (a supplier lending a customer the money to buy its products), and Oracle's filing doesn't name the supplier.",
+          "The filing describes a delayed-draw term loan (a loan taken out in stages when needed) of up to $15.7bn, available until March 2029 at a fixed 5.5%. Each stage is repaid over five years, and nothing had been borrowed by 30 November.",
+          "The loan is secured by a lien (a legal claim allowing the lender to take the asset if it isn't repaid) on the equipment. Oracle would reportedly own the chips and lease them to OpenAI.",
+          "Oracle's five-year CDS (credit default swaps, insurance against a borrower defaulting) recently passed 420 basis points (4.2% of the insured debt a year), a record, according to outlets following the FT-reported trend."
+        ],
+        "tags": [
+          "credit",
+          "tech",
+          "ai"
+        ]
+      },
+      {
+        "headline": "Google says a hacker copied code from two of its Gemini AI models",
+        "simple": "Someone used a weakness involving an employee's login to get into a Google test system over Christmas and copy AI code. Google says it found no sign that customer data was accessed.",
+        "interview_line": "The Google breach shows that AI companies' most valuable assets can be copied, so security now matters to what those companies are worth.",
+        "detail": [
+          "This is a major business story today, but I couldn't confirm the FT's own coverage. Alphabet, Google's parent, reported it in an 8-K (a US filing that tells investors about important events) under the section for material cyber incidents (ones significant to investors).",
+          "The intrusion happened on 24-25 December in a standalone cloud testing environment (a separate system used for trials). Code from Gemini 4 Hydrogen and Gemini 4 Carbon was copied.",
+          "Google hasn't said whether model weights (the learned numbers that make an AI model work) were taken. That matters because weights could be far more useful to a rival than code alone.",
+          "Alphabet shares closed down about 1.6% on Tuesday, while cybersecurity firms CrowdStrike and Palo Alto Networks reportedly rose about 1.5%. Google is working with federal authorities on an investigation (an official inquiry)."
+        ],
+        "tags": [
+          "tech",
+          "cybersecurity",
+          "ai"
+        ]
+      },
+      {
+        "headline": "Investors look for clues tonight on whether US interest rates will rise again in January",
+        "simple": "The US central bank publishes notes from its December meeting this evening. Most investors already expect it to raise interest rates again next month, which would make borrowing cost more.",
+        "interview_line": "With markets seeing about an 85% chance of a January rise, what matters in the minutes is how many officials want to keep going after that.",
+        "detail": [
+          "This is a market-wide story today, but I couldn't confirm the FT's own coverage. The FOMC (the Federal Reserve committee that sets US interest rates) publishes its minutes (the written record of a meeting) at 2pm in New York, 7pm in London.",
+          "On 9 December it voted 12-0 to raise the federal funds rate (the overnight rate that guides US borrowing costs) by 25 basis points (0.25 percentage points) to 4.00-4.25%.",
+          "CME FedWatch (a tool that estimates rate odds from futures prices) shows about an 85% chance of another quarter-point rise on 27 January. It also showed about 63% odds of a total half-point increase by March.",
+          "PCE inflation (the Fed's preferred measure of price rises) was reported at 3.8%, well above its 2% target. The minutes won't reflect data released since the meeting, so markets may treat them as slightly out of date."
+        ],
+        "tags": [
+          "rates",
+          "macro",
+          "central banks"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "Record AI default-insurance costs could make ordinary bond sales dearer for heavily indebted tech companies, pushing them towards supplier loans, asset-backed debt and leasing. That creates structuring work for banks.",
+      "The Google breach may support demand for cybersecurity deals and make buyers check security more closely in due diligence (the investigation before a purchase).",
+      "Another Fed rise would lift the cost of floating-rate buyout loans, putting pressure on LBO valuations (prices for debt-funded buyouts) and encouraging borrowers to refinance early if markets allow."
+    ],
+    "left_field_question": "If a chipmaker lends a customer the money to buy its chips, has it really made a sale?",
+    "left_field_answer": "Yes, if the customer truly controls the chips and is likely to pay, but the sale is lower quality than one paid in cash. The chipmaker has swapped the risk of weak demand for the risk of not being repaid. I'd look at how much of its growth relies on its own lending, and what the chips would be worth if it had to take them back."
+  },
+  {
     "id": "2026-12-29",
     "date": "2026-12-29",
     "market_snapshot": "Tue: Nikkei +1.4% to ~60,756 · STOXX 600 +0.2% early · FTSE 100 +0.2% early to ~10,964 · Brent ~$91 (+1.2%) · US 10y ~5.03-5.07% · USD/JPY ~162.7 · Mon US close: S&P 500 -0.2% to 7,419 · Nasdaq -0.4% · Dow -0.1% · ft.com not reachable; figures from secondary outlets, approximate",
