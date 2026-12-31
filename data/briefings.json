@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-31",
+    "date": "2026-12-31",
+    "market_snapshot": "Thu early: Brent ~$87-88 (up about 4%) · STOXX 600 -0.1% to ~662.3 · FTSE 100 +0.1% · US 10y ~5.14% (six-week high) · USD/JPY ~162.4-162.5 · Wed US close: S&P 500 -0.8% to 7,331 · Nasdaq -0.8% · Dow -1.0% to 49,963 · ft.com not reachable; figures from secondary outlets, approximate",
+    "stories": [
+      {
+        "headline": "Oil jumps about 4% on reports that Trump may order new strikes on Iran",
+        "simple": "Oil got more expensive after reports that the US is thinking about attacking Iran again. No final decision has been made, but traders worry that less oil could get through.",
+        "interview_line": "Higher oil prices push up inflation, which makes it harder for central banks to stop raising interest rates.",
+        "detail": [
+          "This is a major market story today, but I couldn't confirm the FT's own coverage. Brent (the global oil price benchmark) rose about 4% to roughly $87-88 a barrel in early trading.",
+          "Iran's military said seven tankers hit naval mines near the Strait of Hormuz (a narrow Gulf shipping route vital to oil exports) overnight. That claim comes from one side of the conflict.",
+          "The 10-year Treasury yield (what the US government pays to borrow for 10 years) reached a six-week high of about 5.145%, as dearer oil added to inflation worries.",
+          "Analysts expect a geopolitical risk premium (extra cost added to the price because of conflict) to last into 2027. A 5m-barrel rise in US crude stocks and forecasts of a 2027 surplus (more oil than buyers need) pull the other way."
+        ],
+        "tags": [
+          "energy",
+          "geopolitics",
+          "rates"
+        ]
+      },
+      {
+        "headline": "Almost all US central bank officials expect to keep raising interest rates",
+        "simple": "Notes from the US central bank's December meeting show officials are still worried about rising prices. Most think borrowing costs will need to go up again.",
+        "interview_line": "The minutes barely changed the odds of a January rise, so the real debate is now how far and how fast rates go up in 2027.",
+        "detail": [
+          "This is a market-wide story today, but I couldn't confirm the FT's own coverage. The FOMC minutes (the written record of the Federal Reserve's rate-setting meeting) came out on Wednesday evening, UK time.",
+          "Officials voted 12-0 in December for a 25 basis point rise (0.25 percentage points) to 4.00-4.25%. Two were reported to have been open to a 50 basis point move (0.5 points).",
+          "CME FedWatch (a tool that estimates rate odds from futures prices) still showed about an 85% chance of a quarter-point rise in January, unchanged after the release.",
+          "The S&P 500 (an index of 500 large US companies) closed down 0.8%, its third fall in a row, and the Dow (an index of 30 big US companies) ended below 50,000. Much of the drop reportedly came before the minutes."
+        ],
+        "tags": [
+          "rates",
+          "macro",
+          "central banks"
+        ]
+      },
+      {
+        "headline": "Companies agreed $5.2tn of takeovers in 2026, driven by a few giant deals",
+        "simple": "Companies spent 15% more on buying each other this year than last year. Most of the increase came from very large deals, and bankers expect 2027 to be busy too.",
+        "interview_line": "It was a huge year for deals by value, but it leaned on a small number of giant ones, so I'd want to see activity spread more widely in 2027.",
+        "detail": [
+          "Global M&A (mergers and acquisitions, companies buying or combining with each other) reached $5.2tn by 29 December, according to LSEG data reported by Reuters. I couldn't confirm the FT's own coverage.",
+          "Megadeals (here, deals worth over $5bn) hit a record total value and made up about three-quarters of the year's growth. The largest was SpaceX's $250bn purchase of xAI.",
+          "Cross-border M&A (buyer and target in different countries) rose 26% to $1.76tn, while software deal value rose about 48% to roughly $564bn.",
+          "One data compilation puts 2021 higher, at $5.7tn, so 2026 may not be an overall record. Investment banking fees (what banks earn for advising on deals and raising money) were $117bn by early November, up 12%."
+        ],
+        "tags": [
+          "m&a",
+          "banking",
+          "private equity"
+        ]
+      }
+    ],
+    "ibd_relevance": [
+      "A $5.2tn deal year supports advisory fees going into 2027, but reliance on megadeals favours the banks that win the largest mandates (jobs advising on a deal).",
+      "A 10-year US yield above 5.1% and more expected Fed rises make bonds and buyout loans dearer, which can lower what debt-funded buyers are able to pay.",
+      "Higher oil prices boost energy companies' cash for deals, but sharp swings make it harder for buyers and sellers to agree on a price."
+    ],
+    "left_field_question": "If borrowing costs are this high, why did companies still agree $5.2tn of takeovers?",
+    "left_field_answer": "The biggest buyers often don't depend on borrowing, because they can pay with their own shares or cash. They may also see waiting as the bigger risk, especially in AI. High rates hurt smaller, debt-funded deals more, which fits a year when giant deals drove most of the growth."
+  },
+  {
     "id": "2026-12-30",
     "date": "2026-12-30",
     "market_snapshot": "Wed: Nikkei +0.5% to 61,060 (final 2026 close) · STOXX 600 +0.25% early to ~663.7 · FTSE 100 +0.3% early to ~10,974 · Brent below $89 (-0.7%) · US 10y ~5.06% · USD/JPY hit 162.05, yen up as much as 0.4% · Tue US close: S&P 500 -0.3% to 7,393 · Nasdaq -0.6% · Dow -0.1% · ft.com not reachable; figures from secondary outlets, approximate",
